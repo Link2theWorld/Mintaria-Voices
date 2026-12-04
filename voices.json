@@ -1,0 +1,2562 @@
+[
+ {
+  "id": "designer-derived-shuaixing",
+  "name": "惊鸿",
+  "series": "设计师系列",
+  "tier": "plus",
+  "file": "designer-derived-shuaixing.mintpth",
+  "size": 55071426,
+  "sha256": "0b29655f00cf11ed6182ecf74b2455120d4a348a848f8be9349f6ba703add1e2",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-designer/designer-derived-shuaixing.mintpth"
+ },
+ {
+  "id": "designer-derived-yuanqi",
+  "name": "朝露",
+  "series": "设计师系列",
+  "tier": "plus",
+  "file": "designer-derived-yuanqi.mintpth",
+  "size": 55071420,
+  "sha256": "854ce7d58149eca5a7f1702134b242f8370f347113ee43c64bd70da8fedf845c",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-designer/designer-derived-yuanqi.mintpth"
+ },
+ {
+  "id": "designer-derived-zhiyu",
+  "name": "暖笺",
+  "series": "设计师系列",
+  "tier": "plus",
+  "file": "designer-derived-zhiyu.mintpth",
+  "size": 55071418,
+  "sha256": "d1a368f69bcbc51097610a438d8d5f077e6d8146f7eaf78ef64f197c9e01a085",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-designer/designer-derived-zhiyu.mintpth"
+ },
+ {
+  "id": "designer-g359",
+  "name": "凤仪",
+  "series": "设计师系列",
+  "tier": "plus",
+  "file": "designer-g359.mintpth",
+  "size": 55185172,
+  "sha256": "4b3355f4820374dbc93413edd987e3302ba23f9d629e77597a5ad88f946e2e41",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-designer/designer-g359.mintpth"
+ },
+ {
+  "id": "designer-keruan",
+  "name": "兰若",
+  "series": "设计师系列",
+  "tier": "plus",
+  "file": "designer-keruan.mintpth",
+  "size": 55025158,
+  "sha256": "da840fdf5d4bab4b8e65f63bf736f9cc6d6da37b18c13381c9e362caf38eef06",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-designer/designer-keruan.mintpth"
+ },
+ {
+  "id": "designer-luoluo",
+  "name": "云岫",
+  "series": "设计师系列",
+  "tier": "plus",
+  "file": "designer-luoluo.mintpth",
+  "size": 51234795,
+  "sha256": "83d00edae635e4c4769537dc356d0b6a85df11e07f509e7e8174a99082be8cd6",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-designer/designer-luoluo.mintpth"
+ },
+ {
+  "id": "designer-mi-test",
+  "name": "灵犀",
+  "series": "设计师系列",
+  "tier": "plus",
+  "file": "designer-mi-test.mintpth",
+  "size": 57582294,
+  "sha256": "fff324271f8365d8bd436a95d4177efb7ad2d040511ce008a885311d0b89185e",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-designer/designer-mi-test.mintpth"
+ },
+ {
+  "id": "designer-nhy-e710-s3550",
+  "name": "凝霜",
+  "series": "设计师系列",
+  "tier": "plus",
+  "file": "designer-nhy-e710-s3550.mintpth",
+  "size": 57586098,
+  "sha256": "5e395136df6c2427514ceb88ba35f484750386d74bc383b433781b16e04f88de",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-designer/designer-nhy-e710-s3550.mintpth"
+ },
+ {
+  "id": "designer-anya",
+  "name": "沐歌",
+  "series": "设计师系列",
+  "tier": "plus",
+  "file": "designer-anya.mintpth",
+  "size": 57582294,
+  "sha256": "53b17c00f3a4c837e7c5a186ce7e2e0dd110df7038909f796190be5d3ab82048",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-designer/designer-anya.mintpth"
+ },
+ {
+  "id": "designer-shaoyu",
+  "name": "玉衡",
+  "series": "设计师系列",
+  "tier": "plus",
+  "file": "designer-shaoyu.mintpth",
+  "size": 55210317,
+  "sha256": "a56b178a38e429dd9b10ab51e277aa2b37e818f87941bd61f8c56dfa0da799da",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-designer/designer-shaoyu.mintpth"
+ },
+ {
+  "id": "designer-sun-e250-s1250",
+  "name": "朝颜",
+  "series": "设计师系列",
+  "tier": "plus",
+  "file": "designer-sun-e250-s1250.mintpth",
+  "size": 57582309,
+  "sha256": "482bc66d96fcfcebe956f20f76ad2fd8f17c5c735fe0f7110451149a84a2f3e0",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-designer/designer-sun-e250-s1250.mintpth"
+ },
+ {
+  "id": "designer-v2-aiso-sittori",
+  "name": "烟雨",
+  "series": "设计师系列",
+  "tier": "plus",
+  "file": "designer-v2-aiso-sittori.mintpth",
+  "size": 55074625,
+  "sha256": "f07726eb5c9d21531e82a620260a0f8df008bc06cc1539e1754e57f847e94b4e",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-designer/designer-v2-aiso-sittori.mintpth"
+ },
+ {
+  "id": "designer-xiaojudlc",
+  "name": "金粟",
+  "series": "设计师系列",
+  "tier": "plus",
+  "file": "designer-xiaojudlc.mintpth",
+  "size": 55218100,
+  "sha256": "66dcf6607bc2bc296895653c2f5fc853b49d0b53c4b6e343d34b47c6e4a93016",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-designer/designer-xiaojudlc.mintpth"
+ },
+ {
+  "id": "designer-yezi",
+  "name": "青鸾",
+  "series": "设计师系列",
+  "tier": "plus",
+  "file": "designer-yezi.mintpth",
+  "size": 55186673,
+  "sha256": "43e11fc5f12392936734e909513c64d00083f4e8aa8467657f0e5ce4a36597e4",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-designer/designer-yezi.mintpth"
+ },
+ {
+  "id": "designer-yuejie",
+  "name": "浮玉",
+  "series": "设计师系列",
+  "tier": "plus",
+  "file": "designer-yuejie.mintpth",
+  "size": 55013709,
+  "sha256": "0764b62062aa0eb89e1eec33347d9f086d527bb380031eada6d66e2ed28a0ec3",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-designer/designer-yuejie.mintpth"
+ },
+ {
+  "id": "premium-male-02",
+  "name": "祁野",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-02.mintpth",
+  "size": 55225876,
+  "sha256": "94d396b9b4be3cda0ea95c136626d634282354106eeaf95b1cb16510d1e162c0",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-02.mintpth"
+ },
+ {
+  "id": "premium-male-03",
+  "name": "陆川",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-03.mintpth",
+  "size": 55225417,
+  "sha256": "b63fac966aceb4f52b977503e4be3dfd88b7432ebb893d4455d09c87574b47db",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-03.mintpth"
+ },
+ {
+  "id": "premium-male-04",
+  "name": "沈砚",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-04.mintpth",
+  "size": 55219476,
+  "sha256": "a48f458a45b4fb0dc100beb8dbe185c0237d925ebc0bb2ad2aa9a14de4909e89",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-04.mintpth"
+ },
+ {
+  "id": "premium-male-06",
+  "name": "江屿",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-06.mintpth",
+  "size": 55020114,
+  "sha256": "4e125f45b6fd165ba94200a2bd13ffe59ad04f2b7bc00999ca0bdcc286f5ca08",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-06.mintpth"
+ },
+ {
+  "id": "premium-male-08",
+  "name": "顾辰",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-08.mintpth",
+  "size": 55020114,
+  "sha256": "2816e7fc127bf589bf9604c6a3060b0fb4bb5460df4a10bfd4c789abe37bbe1b",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-08.mintpth"
+ },
+ {
+  "id": "premium-male-09",
+  "name": "季白",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-09.mintpth",
+  "size": 54996476,
+  "sha256": "53ed11b8a7b0f7ab1acc97ef108f95f6e5cc3a1fc34389ece16c3fb24c4b2236",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-09.mintpth"
+ },
+ {
+  "id": "premium-male-smoky",
+  "name": "贺峥",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-smoky.mintpth",
+  "size": 55029273,
+  "sha256": "aae1ec3d4e51cef35753a5b598e80daa61a626923226b33c4575ddacceb11aa2",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-smoky.mintpth"
+ },
+ {
+  "id": "premium-male-idol",
+  "name": "京墨",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-idol.mintpth",
+  "size": 54996480,
+  "sha256": "963320c42eceebf9534fe0a9093eb802413a5b56b4c359fe019c1f00fb8958e3",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-idol.mintpth"
+ },
+ {
+  "id": "premium-male-young",
+  "name": "时晏",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-young.mintpth",
+  "size": 54996940,
+  "sha256": "a72962f6a241cc67d3bf670ab59e571138230bebfcf3508050e1ccb60529baad",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-young.mintpth"
+ },
+ {
+  "id": "premium-male-slender",
+  "name": "洛言",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-slender.mintpth",
+  "size": 55021051,
+  "sha256": "3a6e2785906ad5fa9e53d99b7f4e057476af21deda8679d98a6309bd7c5dca4d",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-slender.mintpth"
+ },
+ {
+  "id": "premium-male-jay",
+  "name": "星野",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-jay.mintpth",
+  "size": 57584263,
+  "sha256": "df0a49a13c2476e946adbceecd39d118eb844161062edd956046c244203ed9e0",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-jay.mintpth"
+ },
+ {
+  "id": "premium-male-afei",
+  "name": "阿飞",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-afei.mintpth",
+  "size": 57575901,
+  "sha256": "21b52f8199360ef4f2a7f0ea70057d0d4b7a39dd2cd878045a84495070b7c1a9",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-afei.mintpth"
+ },
+ {
+  "id": "premium-male-banfo",
+  "name": "半佛",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-banfo.mintpth",
+  "size": 55193085,
+  "sha256": "dad656deaf3480d7badbe5d5cf87aff1e6648e773a3cf2155fec2eae492bafbe",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-banfo.mintpth"
+ },
+ {
+  "id": "premium-male-haiwangyin",
+  "name": "海王音",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-haiwangyin.mintpth",
+  "size": 55230542,
+  "sha256": "5052e72fffae7bd4952b54369dd2ce4119d642e567f963da038d092579109394",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-haiwangyin.mintpth"
+ },
+ {
+  "id": "premium-male-jinpaigongguan",
+  "name": "金牌男公关",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-jinpaigongguan.mintpth",
+  "size": 54996963,
+  "sha256": "af6acea1c0914903502af082b59f9f6f92cecb07403b7f47d2bf1e55683e8fbb",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-jinpaigongguan.mintpth"
+ },
+ {
+  "id": "premium-male-nanshenyin",
+  "name": "男神音",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-nanshenyin.mintpth",
+  "size": 110292260,
+  "sha256": "c0059b319a2f3fb0218eadb3811ba7b57ef79d16d5c1aa7033f2bb3498e5488b",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-nanshenyin.mintpth"
+ },
+ {
+  "id": "premium-male-nanzhubo",
+  "name": "男主播",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-nanzhubo.mintpth",
+  "size": 110292258,
+  "sha256": "ac94914c60667bd163bb35b01772e3a0c10f9c5d8cb7d185f75d014b500b21d7",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-nanzhubo.mintpth"
+ },
+ {
+  "id": "premium-male-qingshuyin",
+  "name": "青叔音",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-qingshuyin.mintpth",
+  "size": 110292260,
+  "sha256": "d800e8c5e70ddad981d52382bb0c0e83fc72e551fe7df653c135939078254245",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-qingshuyin.mintpth"
+ },
+ {
+  "id": "premium-male-qingnianyin",
+  "name": "青年音",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-qingnianyin.mintpth",
+  "size": 110292261,
+  "sha256": "0316ef27f712cf895efbbb25648ef065e92581f0498fe59c88300e7fa2eeff4d",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-qingnianyin.mintpth"
+ },
+ {
+  "id": "premium-male-wenqing",
+  "name": "温青",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-wenqing.mintpth",
+  "size": 110292251,
+  "sha256": "d40e3b25bd37888c8ad658825375e9efb3f5413eb5dc052c1349c81478e878bf",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-wenqing.mintpth"
+ },
+ {
+  "id": "premium-female-huhu",
+  "name": "呼呼",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-huhu.mintpth",
+  "size": 55185644,
+  "sha256": "ec3326a64d5f0d997ef4d34168bce0c83279cb5b263d3b09362872a43d50b38b",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-huhu.mintpth"
+ },
+ {
+  "id": "premium-female-lulu",
+  "name": "璐璐",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-lulu.mintpth",
+  "size": 57546445,
+  "sha256": "5f3b7bfb0fce4d8510e994f8831bc01483ecf207324588ef23f37b3296da28f4",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-lulu.mintpth"
+ },
+ {
+  "id": "premium-female-xiexie",
+  "name": "谢谢",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-xiexie.mintpth",
+  "size": 55224507,
+  "sha256": "1c4b493c002ba35326c85672ce14e8f3f5cf404d19dddd81e6c22cf59cc0762f",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-xiexie.mintpth"
+ },
+ {
+  "id": "premium-female-qiuqiu",
+  "name": "球球",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-qiuqiu.mintpth",
+  "size": 57587940,
+  "sha256": "26d750f644306b0a1a6378685f2e102b7393ccf120b289fc16dcd3ac57168afe",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-qiuqiu.mintpth"
+ },
+ {
+  "id": "premium-female-sisi",
+  "name": "思思",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-sisi.mintpth",
+  "size": 57552781,
+  "sha256": "29b637cbd44480dd252d8ae984ff7a95d35d523ced24c7d155923337b9e9c5e6",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-sisi.mintpth"
+ },
+ {
+  "id": "premium-female-zaozao",
+  "name": "澡澡",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-zaozao.mintpth",
+  "size": 57587934,
+  "sha256": "a88b15781756bf63d922c9d000f4ab396a7e38a8eaceb142720f4b9890c1c042",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-zaozao.mintpth"
+ },
+ {
+  "id": "premium-female-susu",
+  "name": "酥酥",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-susu.mintpth",
+  "size": 57587938,
+  "sha256": "c6397814e25dc1c80cc336f68df3ca7c92734cf760a047a5bca8adc75aeebd99",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-susu.mintpth"
+ },
+ {
+  "id": "premium-female-weiwei",
+  "name": "薇薇",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-weiwei.mintpth",
+  "size": 57584719,
+  "sha256": "e985f7fc62fabdc2481b339037dda5b8c2f057bdebefbd40e689f54ede11da62",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-weiwei.mintpth"
+ },
+ {
+  "id": "premium-female-youyou",
+  "name": "悠悠",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-youyou.mintpth",
+  "size": 57585179,
+  "sha256": "d72213e758c699f29826fdc428ced3689a18a0e372154150f64ffd3a7d30d4a2",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-youyou.mintpth"
+ },
+ {
+  "id": "premium-female-jiajia",
+  "name": "佳佳",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-jiajia.mintpth",
+  "size": 110292252,
+  "sha256": "66086edc1d71e6143fd18ebbbe9087423f5f0c44a839980684f331e92d85ae35",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-jiajia.mintpth"
+ },
+ {
+  "id": "premium-female-dongyao",
+  "name": "冬瑶",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-dongyao.mintpth",
+  "size": 110292253,
+  "sha256": "0fb1e3f2c49df057168c1d52d88fca32f4e060d63bc27985581b879a9c8b90f2",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-dongyao.mintpth"
+ },
+ {
+  "id": "premium-female-naiguan",
+  "name": "奶罐",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-naiguan.mintpth",
+  "size": 110292253,
+  "sha256": "4896b23177f84e3d218c2ce939da81527995aaf24f276674a8ad6a917c53fe5a",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-naiguan.mintpth"
+ },
+ {
+  "id": "premium-female-shuxia",
+  "name": "姝霞",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-shuxia.mintpth",
+  "size": 110292252,
+  "sha256": "c3ff4bd2ddb9422c8eb4f826a475f6ce25e6e910ad79438513e980bcd4e56321",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-shuxia.mintpth"
+ },
+ {
+  "id": "premium-female-wanyi",
+  "name": "婉仪",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-wanyi.mintpth",
+  "size": 110292251,
+  "sha256": "54c4ded54bf10fb82ce34c4e4f247c3e15dd4bf108aedbdd8422c048b01e1971",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-wanyi.mintpth"
+ },
+ {
+  "id": "premium-female-xiaomimi",
+  "name": "小咪咪",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-xiaomimi.mintpth",
+  "size": 110292260,
+  "sha256": "b94f61910cc8a4129930d59d8dd52410376b68303943d1fae8eb514250d20536",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-xiaomimi.mintpth"
+ },
+ {
+  "id": "premium-female-gushi",
+  "name": "故事",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-gushi.mintpth",
+  "size": 110292251,
+  "sha256": "a800d26140738d4ebad38d33500dd82fd0c5a9a0ff31bb82e99ce95377c39e57",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-gushi.mintpth"
+ },
+ {
+  "id": "premium-female-mengyue",
+  "name": "梦月",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-mengyue.mintpth",
+  "size": 110292253,
+  "sha256": "b04410404abce4a254580329fec5ad676f565d1c5cdd9d5fd467b861da896c40",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-mengyue.mintpth"
+ },
+ {
+  "id": "premium-female-yingtaoxiong",
+  "name": "樱桃熊",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-yingtaoxiong.mintpth",
+  "size": 115010856,
+  "sha256": "5c8a3a402e3e2e0d12b8cdb8fe41c9a8b5f3e9afe34ab40469fbaf839d7b07b7",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-yingtaoxiong.mintpth"
+ },
+ {
+  "id": "premium-female-chengzi",
+  "name": "橙子",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-chengzi.mintpth",
+  "size": 110292253,
+  "sha256": "79de46925368c87bc62f01ae1b3ee12ac56e2deae3e0029c70989978e02cbbc5",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-chengzi.mintpth"
+ },
+ {
+  "id": "premium-female-maomao",
+  "name": "毛毛",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-maomao.mintpth",
+  "size": 110292252,
+  "sha256": "bbc1e599ee941a848323d099571d394a5902f2280f02997190cec14c26ed8982",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-maomao.mintpth"
+ },
+ {
+  "id": "premium-female-momo",
+  "name": "陌陌",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-momo.mintpth",
+  "size": 110292250,
+  "sha256": "b2cfe68d8fafafc43cdde1af6d49ff15bbc73193321af0471ef853728f57ed62",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-momo.mintpth"
+ },
+ {
+  "id": "premium-female-wanwan",
+  "name": "湾湾",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-wanwan.mintpth",
+  "size": 110292252,
+  "sha256": "ee58b4e615d8a517af9da0d5ca051494869d36160ff943de40eb1eb6f7e74841",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-wanwan.mintpth"
+ },
+ {
+  "id": "premium-female-lingyun",
+  "name": "灵芸",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-lingyun.mintpth",
+  "size": 110292253,
+  "sha256": "a790eea9b504d9c536f980731316f45af1ae60c59378f714484e1486b3ba9613",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-lingyun.mintpth"
+ },
+ {
+  "id": "premium-female-qiqi",
+  "name": "琪琪",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-qiqi.mintpth",
+  "size": 110292250,
+  "sha256": "f4d83ed854e200c832674084db9373c95bd69862777534c87f483154cde76786",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-qiqi.mintpth"
+ },
+ {
+  "id": "premium-female-tiantian",
+  "name": "甜甜",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-tiantian.mintpth",
+  "size": 110292254,
+  "sha256": "a309c1ce685273f860f9b5c4ed508ea4dd8cfed71b08837457ebb7e9fba7f01b",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-tiantian.mintpth"
+ },
+ {
+  "id": "premium-female-huazi",
+  "name": "花子",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-huazi.mintpth",
+  "size": 110292251,
+  "sha256": "51793b049e1f1a5d0ccdff11bf5089ec666491edb7e5efebe0ff71bf6ea8aa3f",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-huazi.mintpth"
+ },
+ {
+  "id": "premium-female-yunyun",
+  "name": "芸芸",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-yunyun.mintpth",
+  "size": 110292252,
+  "sha256": "4928169195aebadf162811ca8ea0a6188300b59eeceff5208de4a31923a2a2ac",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-yunyun.mintpth"
+ },
+ {
+  "id": "premium-female-ruer",
+  "name": "茹儿",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-ruer.mintpth",
+  "size": 110292250,
+  "sha256": "52341bee7cca48d7ce487da41771155bdbc1da7a7e2c46e743c601b4a63fa84b",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-ruer.mintpth"
+ },
+ {
+  "id": "premium-female-lili",
+  "name": "莉莉",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-lili.mintpth",
+  "size": 110292250,
+  "sha256": "f2a938fa0a07e3516164c32d7cc08c12e7caee612c0fea7c7a7b0e22f393b4fb",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-lili.mintpth"
+ },
+ {
+  "id": "premium-female-shali",
+  "name": "莎丽",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-shali.mintpth",
+  "size": 110292251,
+  "sha256": "7ec8d601a1c520aafaf74fa9dabbbd4a3add6539bc08e2a2c805f2f21f9ab39c",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-shali.mintpth"
+ },
+ {
+  "id": "premium-female-yuer",
+  "name": "钰儿",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-yuer.mintpth",
+  "size": 110292250,
+  "sha256": "ae51f239e31c15c52f221c31daba96808ab5ef5790eea99b20b1ae3350634fca",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-yuer.mintpth"
+ },
+ {
+  "id": "premium-female-ake",
+  "name": "阿珂",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-ake.mintpth",
+  "size": 110292249,
+  "sha256": "ef0d2e3e5016130e3c9e15b4a782a84ac898631592abe05a668e838b91aaf87a",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-ake.mintpth"
+ },
+ {
+  "id": "premium-female-wenwen",
+  "name": "雯雯",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-wenwen.mintpth",
+  "size": 110292252,
+  "sha256": "4329a862a1c8aa65440508a1122c97de8c0315c1953270b78f88cab1911996b1",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-wenwen.mintpth"
+ },
+ {
+  "id": "premium-female-nannan",
+  "name": "南南",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-nannan.mintpth",
+  "size": 109898911,
+  "sha256": "910f34067602d6b1ae7eb85c4fd82784ab3b716402149777147122fa84860956",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-nannan.mintpth"
+ },
+ {
+  "id": "premium-female-g372",
+  "name": "清商",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-g372.mintpth",
+  "size": 55124791,
+  "sha256": "948abe9b19b4e8aa66bc9a4730468c531d68ae2a09da922cfc1448f59a128cf0",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-g372.mintpth"
+ },
+ {
+  "id": "premium-female-derived-qingleng",
+  "name": "疏影",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-derived-qingleng.mintpth",
+  "size": 55071430,
+  "sha256": "9a9277e5d0037a506ade8db262d7873ad85e6370010f06530062faaaefb5f7f9",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-derived-qingleng.mintpth"
+ },
+ {
+  "id": "premium-female-g358",
+  "name": "小鹿",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-g358.mintpth",
+  "size": 57591202,
+  "sha256": "ec47f39c50cedd4baf2cb2597ae724e7ef0afef22ede835207d98e1b81c1e4cd",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-g358.mintpth"
+ },
+ {
+  "id": "premium-female-g360",
+  "name": "蔷薇",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-g360.mintpth",
+  "size": 57586094,
+  "sha256": "d1576b1b73e812c65656f260b6328869c67b8378b0cf2094c5e65a2374ed9616",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-g360.mintpth"
+ },
+ {
+  "id": "premium-female-g365",
+  "name": "琉光",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-g365.mintpth",
+  "size": 55193079,
+  "sha256": "4bdb3da09e535b819ef32e095170bc0c9b91e90a97d33cc25f55278488252cda",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-g365.mintpth"
+ },
+ {
+  "id": "premium-female-g366",
+  "name": "霓裳",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-g366.mintpth",
+  "size": 55013703,
+  "sha256": "f53692c02cc04c8a17eeaa748fba9f7f53bbe9e0e591215725338faa6f5e5d0a",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-g366.mintpth"
+ },
+ {
+  "id": "premium-female-jiuyue",
+  "name": "暮秋",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-jiuyue.mintpth",
+  "size": 55019998,
+  "sha256": "cda737bb9970789a44e0152276777e4c97197421b7bdc3312039ddbe90ab63d7",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-jiuyue.mintpth"
+ },
+ {
+  "id": "premium-female-kekev2-e300",
+  "name": "蜜桃",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-kekev2-e300.mintpth",
+  "size": 55223016,
+  "sha256": "ea1d7d78e4dacc86b4427f7b08f1344e3d461fb36c37de1179f5819cf5e61850",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-kekev2-e300.mintpth"
+ },
+ {
+  "id": "premium-female-lins",
+  "name": "澜音",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-lins.mintpth",
+  "size": 54996476,
+  "sha256": "4e96c28100dae1a0c9a9cd94033529d4ed94e0158cc24fc55822aaf98423faf4",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-lins.mintpth"
+ },
+ {
+  "id": "premium-female-mabaoguo",
+  "name": "糯米",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-mabaoguo.mintpth",
+  "size": 55027439,
+  "sha256": "f6689343bbb0a5bab156afca5cabf0e42d2c265a66095354b36d95e60934ade3",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-mabaoguo.mintpth"
+ },
+ {
+  "id": "premium-female-maobailing-rvc",
+  "name": "溪光",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-maobailing-rvc.mintpth",
+  "size": 55225354,
+  "sha256": "35c922ae93999cbb365d8bb91d96e13e5d03eec0a0bc59b2a3943f9d5c4d9655",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-maobailing-rvc.mintpth"
+ },
+ {
+  "id": "premium-female-me",
+  "name": "阿栀",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-me.mintpth",
+  "size": 54995419,
+  "sha256": "61f12c0d582c2b60b76a7c47fb06727a88cc242b6c1d370b6d15b4b8d90590f7",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-me.mintpth"
+ },
+ {
+  "id": "premium-female-ruoxue",
+  "name": "初霁",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-ruoxue.mintpth",
+  "size": 55216723,
+  "sha256": "8d267f580a4394d6ff4edb180a3c94d7d7f1be5c3e199f7fecf7db375aa3e7db",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-ruoxue.mintpth"
+ },
+ {
+  "id": "premium-female-shaonv",
+  "name": "初夏",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-shaonv.mintpth",
+  "size": 55022869,
+  "sha256": "7f0c797a6e7692a397ab2ad46c9a1393321bb7ab48b945f8fced3744dca5c776",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-shaonv.mintpth"
+ },
+ {
+  "id": "premium-female-shaonv-rd2031",
+  "name": "晚晴",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-shaonv-rd2031.mintpth",
+  "size": 55186702,
+  "sha256": "b7f9c222d3568b616f852a462674e5b727e37bc562085704ae6826caf1b24da1",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-shaonv-rd2031.mintpth"
+ },
+ {
+  "id": "premium-female-shaonvyin",
+  "name": "奶糖",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-shaonvyin.mintpth",
+  "size": 55022419,
+  "sha256": "33f0d7bf67f85ef61ea22e1b3250fc78a8d515e6461cc6f8c1a4f0fa39c2ca3a",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-shaonvyin.mintpth"
+ },
+ {
+  "id": "premium-female-g334",
+  "name": "星尘",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-g334.mintpth",
+  "size": 55033937,
+  "sha256": "f2f4367e3ab926872ab1f6467df626c3252ff42405495b5f496f33938a534d12",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-g334.mintpth"
+ },
+ {
+  "id": "premium-female-uu",
+  "name": "柚柚",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-uu.mintpth",
+  "size": 54990065,
+  "sha256": "97f1d3da99a002b77119198905da001f44c74904c52d09f112d9d16d0be95df9",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-uu.mintpth"
+ },
+ {
+  "id": "premium-female-g348",
+  "name": "听雪",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-g348.mintpth",
+  "size": 55022408,
+  "sha256": "ed3c71383279dd99479d2b0def9445a6160ac715cada78acc3304c12ee514079",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-g348.mintpth"
+ },
+ {
+  "id": "premium-female-wz",
+  "name": "紫苏",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-wz.mintpth",
+  "size": 55192027,
+  "sha256": "482a21dc6c967afc6bcee0e4d1d0d39d42ca7b9ed022a5515dd0dc9523b9d6d9",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-wz.mintpth"
+ },
+ {
+  "id": "premium-female-xiaom48",
+  "name": "糖霜",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-xiaom48.mintpth",
+  "size": 57575905,
+  "sha256": "bed31d376ceacd417d2fef575f40c1ac6157be9de5a505b8eb5289eb4c7925ea",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-xiaom48.mintpth"
+ },
+ {
+  "id": "premium-female-xinguaiv1",
+  "name": "栗子",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-xinguaiv1.mintpth",
+  "size": 55021499,
+  "sha256": "7f768ca80b3c5b7c69c4a59c2561784c3429834c7be2652109910ef1f73ef943",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-xinguaiv1.mintpth"
+ },
+ {
+  "id": "premium-female-xuegao",
+  "name": "云朵",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-xuegao.mintpth",
+  "size": 55013715,
+  "sha256": "d164fb8294f506907472a8f11cbef035b7a8aec484a79b0c56ec5fe206b0a34d",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-xuegao.mintpth"
+ },
+ {
+  "id": "premium-female-yeji",
+  "name": "云舒",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-yeji.mintpth",
+  "size": 55217641,
+  "sha256": "366f951870f79b7f8dcec08f601cff692668bd26d5c1eaf73861e936ee17f898",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-yeji.mintpth"
+ },
+ {
+  "id": "premium-female-yiyi",
+  "name": "念念",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-yiyi.mintpth",
+  "size": 55226789,
+  "sha256": "80230cf42ea2e0cc169cd78f66f12aac69256484ebd22b075021a9cea7429b38",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-yiyi.mintpth"
+ },
+ {
+  "id": "premium-female-yujie",
+  "name": "霜序",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-yujie.mintpth",
+  "size": 57552837,
+  "sha256": "ffae44de2fb70acc36ec878b999e1a9fc50a641195d886e1d1568df870650147",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-yujie.mintpth"
+ },
+ {
+  "id": "premium-female-zls",
+  "name": "青梧",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-zls.mintpth",
+  "size": 57545385,
+  "sha256": "542b74491d5ca7f11aa0cd7e993206c57cfe04c971a466edb63c885dfad2982e",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-zls.mintpth"
+ },
+ {
+  "id": "premium-male-bocai",
+  "name": "菠菜",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-male-bocai.mintpth",
+  "size": 57576937,
+  "sha256": "d592758bb888618d8db05b52d56aabe52e0fb4856739ef258f3c164d2051a63c",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-male-bocai.mintpth"
+ },
+ {
+  "id": "idol-aespa-karina",
+  "name": "柳智每",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-aespa-karina.mintpth",
+  "size": 56277417,
+  "sha256": "670535766dadbee6585115ecbcdc773f3821b9892eafd8bcd35d02eaa2a1ed69",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-01.mintpth"
+ },
+ {
+  "id": "idol-aespa-winter",
+  "name": "银纹庭",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-aespa-winter.mintpth",
+  "size": 57588387,
+  "sha256": "fffae834133df633c2bfbc4a20053f3fa19c2db04d210e839f0a773adde2c384",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-02.mintpth"
+ },
+ {
+  "id": "idol-aespa-ningning",
+  "name": "宁艺灼",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-aespa-ningning.mintpth",
+  "size": 55228181,
+  "sha256": "6d1af4b974ca3e4ac76d0b0a21498fefaa61d8fdfe0051b47516c15e4c91e023",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-03.mintpth"
+ },
+ {
+  "id": "idol-aespa-giselle",
+  "name": "枝璃",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-aespa-giselle.mintpth",
+  "size": 57582739,
+  "sha256": "81ce47a575bd3b96e07784da64701943d74880c2df195d077c0e972b40e703c9",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-04.mintpth"
+ },
+ {
+  "id": "idol-babymonster-pharita",
+  "name": "帕莉塔",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-babymonster-pharita.mintpth",
+  "size": 57582754,
+  "sha256": "d6055cfe120578448a4a354c796f6053e1402e0e54cbc6377b6f1dfd1f52e9b1",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-05.mintpth"
+ },
+ {
+  "id": "idol-blackpink-jennie",
+  "name": "金甄妮",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-blackpink-jennie.mintpth",
+  "size": 55231468,
+  "sha256": "f15a34384291b238ed995f42d253c90a85cc9e0d24b1f0adb6a66f2efd559a4b",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-06.mintpth"
+ },
+ {
+  "id": "idol-blackpink-jisoo",
+  "name": "金智绣",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-blackpink-jisoo.mintpth",
+  "size": 57582746,
+  "sha256": "470bcbe655b8349e27ff511028bc79b47070ee88b377239b9ca2ef148fa7b6ad",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-07.mintpth"
+ },
+ {
+  "id": "idol-blackpink-lisa",
+  "name": "莉莎",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-blackpink-lisa.mintpth",
+  "size": 55118760,
+  "sha256": "7c4c87d091b3634d2f28f4b4ccb05fc5c0afd9743dc1c9613fa544ef94a6174f",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-08.mintpth"
+ },
+ {
+  "id": "idol-blackpink-rose",
+  "name": "朴彩瑛",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-blackpink-rose.mintpth",
+  "size": 55026407,
+  "sha256": "1e16a7dbdbe3772893f5705059adc8d1484e028340e967d6b850c9313e7d86ac",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-09.mintpth"
+ },
+ {
+  "id": "idol-gfriend-sowon",
+  "name": "金韶晴",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-gfriend-sowon.mintpth",
+  "size": 55193551,
+  "sha256": "dbf51fb9dd9a28983b73f5147c2e56807389895ece5ff62c2ee619849542b735",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-10.mintpth"
+ },
+ {
+  "id": "idol-gfriend-yerin",
+  "name": "郑艺凛",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-gfriend-yerin.mintpth",
+  "size": 55193551,
+  "sha256": "e7afec2b4245f8378f9627a90e7f09cb06d850adbe049c420a5a318d23162403",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-11.mintpth"
+ },
+ {
+  "id": "idol-gfriend-yuju",
+  "name": "崔俞娜",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-gfriend-yuju.mintpth",
+  "size": 55193090,
+  "sha256": "e681de602625d5b1a958bea4997ee69e587f46d91ad22971ae7ada092ab28fe2",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-12.mintpth"
+ },
+ {
+  "id": "idol-i-dle-shuhua",
+  "name": "叶舒桦",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-i-dle-shuhua.mintpth",
+  "size": 57590756,
+  "sha256": "9290583d8e5866c2b722499eb2660305fa78b7dc00b838ded1d79c455d58a4f2",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-13.mintpth"
+ },
+ {
+  "id": "idol-i-dle-soyeon",
+  "name": "田筱娟",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-i-dle-soyeon.mintpth",
+  "size": 55217159,
+  "sha256": "43dcc3f64a09eeb999b07c819c03bd80423c1e28441589911bb3689606cc3f02",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-14.mintpth"
+ },
+ {
+  "id": "idol-itzy-ryujin",
+  "name": "申瑠臻",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-itzy-ryujin.mintpth",
+  "size": 55020118,
+  "sha256": "61917b8b65a8d8ab00d714511a509acc6cc8f08eb9160ce989ae56a3c7062d26",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-15.mintpth"
+ },
+ {
+  "id": "idol-itzy-yeji",
+  "name": "黄礼祉",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-itzy-yeji.mintpth",
+  "size": 57589764,
+  "sha256": "b76daf1dad128b1cfaaaf3e876699b4a81eb878e9a807f538f49e42f8081aae6",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-16.mintpth"
+ },
+ {
+  "id": "idol-ive-leeseo",
+  "name": "李瑞熙",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-ive-leeseo.mintpth",
+  "size": 55225399,
+  "sha256": "d143bd9ec9dc7a749aeb99f8fc46180b520d966256d35c0af8cd0dcf89da5950",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-17.mintpth"
+ },
+ {
+  "id": "idol-ive-wonyoung",
+  "name": "张元瑛",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-ive-wonyoung.mintpth",
+  "size": 57585621,
+  "sha256": "5523f6c0d46742f166c4e640c068cd07ed8619c6d4f21d893695398d7ad64d76",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-18.mintpth"
+ },
+ {
+  "id": "idol-le-sserafim-chaewon",
+  "name": "金采媛",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-le-sserafim-chaewon.mintpth",
+  "size": 55026417,
+  "sha256": "8edf6cb845aa1fd56fd4567e2f8b81b35f7d5c5ac7965fd921b8985c3f41322d",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-19.mintpth"
+ },
+ {
+  "id": "idol-le-sserafim-kazuha",
+  "name": "中村一烨",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-le-sserafim-kazuha.mintpth",
+  "size": 55030666,
+  "sha256": "3aff5025e37be7f129eb78a22aca300cc7c01c429b512235c70771dbe3e4e469",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-20.mintpth"
+ },
+ {
+  "id": "idol-le-sserafim-sakura",
+  "name": "宫咲良",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-le-sserafim-sakura.mintpth",
+  "size": 57589782,
+  "sha256": "0444809d57737ca52ec3c33909ba105b0cc3e97cf725b4a15984249ea957be69",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-21.mintpth"
+ },
+ {
+  "id": "idol-le-sserafim-yunjin",
+  "name": "许允甄",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-le-sserafim-yunjin.mintpth",
+  "size": 56276046,
+  "sha256": "2fb09494b9107394b34bdc8f49c29bed5a8e70b0b148e98ba25557269e5f7ba2",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-22.mintpth"
+ },
+ {
+  "id": "idol-newjeans-haerin",
+  "name": "姜海凛",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-newjeans-haerin.mintpth",
+  "size": 55217165,
+  "sha256": "4c247ff63c830668e130055e9650184850b36db345e4e0f0cf3c91798d3ecf02",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-23.mintpth"
+ },
+ {
+  "id": "idol-newjeans-hanni",
+  "name": "范昵",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-newjeans-hanni.mintpth",
+  "size": 54996942,
+  "sha256": "f433917780f2823ddb9375e51735738a5e4ab6fa67e00039fb7884c9363cebe0",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-24.mintpth"
+ },
+ {
+  "id": "idol-newjeans-minji",
+  "name": "金玟祉",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-newjeans-minji.mintpth",
+  "size": 57588701,
+  "sha256": "3b4945bef9806238c6ae8f1e9118df86c6facec1b45aef56be44ccb17b7b666c",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-25.mintpth"
+ },
+ {
+  "id": "idol-nmixx-bae",
+  "name": "裴真绣",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-nmixx-bae.mintpth",
+  "size": 55192922,
+  "sha256": "a6ea5334d9ac5712cc20b8633414d7c5df241a65623abbca2b51f8b474186169",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-26.mintpth"
+ },
+ {
+  "id": "idol-red-velvet-joy",
+  "name": "朴绣荣",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-red-velvet-joy.mintpth",
+  "size": 54995899,
+  "sha256": "57ea8b30ee1e11e7e36322b26b51b1d1be9e8698aa6213b9afe991b554b40e74",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-27.mintpth"
+ },
+ {
+  "id": "idol-red-velvet-wendy",
+  "name": "孙盛莞",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-red-velvet-wendy.mintpth",
+  "size": 55228638,
+  "sha256": "826a7e904e29867f6f12f62fb3335609fb8346ff9f184fbff96909a72156140a",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-28.mintpth"
+ },
+ {
+  "id": "idol-red-velvet-yeri",
+  "name": "金艺凛",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-red-velvet-yeri.mintpth",
+  "size": 57576030,
+  "sha256": "1ff533ebcea45bc726bf2c27e2b049d949815263d1766fefe39f121f3de2c7ca",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-29.mintpth"
+ },
+ {
+  "id": "idol-snsd-taeyeon",
+  "name": "金泰研",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-snsd-taeyeon.mintpth",
+  "size": 55026403,
+  "sha256": "f5a5de892cc0226c3afab428405a463dc5625356444579b63acbb6d97fb8dc75",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-30.mintpth"
+ },
+ {
+  "id": "idol-snsd-tiffany",
+  "name": "黄美瑛",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-snsd-tiffany.mintpth",
+  "size": 57588387,
+  "sha256": "e2e0491070d96ae3055a9932ed809965f2807d6a7f0eab4089fa19b9f0c74779",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-31.mintpth"
+ },
+ {
+  "id": "idol-twice-jeongyeon",
+  "name": "俞定妍",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-twice-jeongyeon.mintpth",
+  "size": 56274132,
+  "sha256": "38090979e97800df2688e9c1b7df19af2e1441152e376ccce9171dff5a11dbee",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-32.mintpth"
+ },
+ {
+  "id": "idol-twice-jihyo",
+  "name": "朴志效",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-twice-jihyo.mintpth",
+  "size": 55224503,
+  "sha256": "0a86bd7d6e07d1b5ae2b595257f07c7f771450000c8639ccf21779b3f4f2deb6",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-33.mintpth"
+ },
+ {
+  "id": "idol-twice-mina",
+  "name": "名井楠",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-twice-mina.mintpth",
+  "size": 57584234,
+  "sha256": "7d93cb3f018e2499c268d790c79fc1d7e0009f51fa44198b880f8bb13e6e89d4",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-34.mintpth"
+ },
+ {
+  "id": "idol-twice-momo",
+  "name": "平井珧",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-twice-momo.mintpth",
+  "size": 57584234,
+  "sha256": "c8ecc90ace23ea404586bf15deacf5b6c31b3439dcd2b0c08d3082a04969839b",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-35.mintpth"
+ },
+ {
+  "id": "idol-twice-nayeon",
+  "name": "林娜妍",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-twice-nayeon.mintpth",
+  "size": 57585160,
+  "sha256": "ba33f32a3d4c5032a42007016cac679da8e21be3958dfb9d406619ea33583a18",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-36.mintpth"
+ },
+ {
+  "id": "idol-twice-sana",
+  "name": "凑纱夏",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-twice-sana.mintpth",
+  "size": 57589305,
+  "sha256": "b932a3135c946085f9d2913401f75142a7a60c34f42dfa5ea22611041d234f65",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-37.mintpth"
+ },
+ {
+  "id": "idol-twice-tzuyu",
+  "name": "周紫瑜",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-twice-tzuyu.mintpth",
+  "size": 55193976,
+  "sha256": "6aeb926d981206a4b599892b8f2d4fc989772214d4bd2145e956697f8aa1748f",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-38.mintpth"
+ },
+ {
+  "id": "idol-solo-iu",
+  "name": "李知蒽",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-solo-iu.mintpth",
+  "size": 55026388,
+  "sha256": "f39c5082063d39c083957fe83af9a8902a0758af38680ca50ef84aa59e73f049",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-39.mintpth"
+ },
+ {
+  "id": "idol-solo-jeon",
+  "name": "全昭蜜",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-solo-jeon.mintpth",
+  "size": 55224040,
+  "sha256": "d7981b410c4302b3501efa2b63abb0e263a7eddff6415ca857e4f8cdeba3099a",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-40.mintpth"
+ },
+ {
+  "id": "idol-bts-j-hope",
+  "name": "郑浩熙",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-bts-j-hope.mintpth",
+  "size": 55233748,
+  "sha256": "dd525d5ec7fac26bc1d4e7bdd62a72674d7e6101a308f8375e35f68e04e32408",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-41.mintpth"
+ },
+ {
+  "id": "idol-bts-jimin",
+  "name": "朴智玟",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-bts-jimin.mintpth",
+  "size": 55193972,
+  "sha256": "2a771e0b545fa123917bb915adcad40599e41e576420c20227bdd42ae66345f4",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-42.mintpth"
+ },
+ {
+  "id": "idol-bts-jin",
+  "name": "金烁甄",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-bts-jin.mintpth",
+  "size": 55230464,
+  "sha256": "afc2a6ef75dd36b47620064149da709e2c3c09388fcf6d23550c8c9126a47638",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-43.mintpth"
+ },
+ {
+  "id": "idol-bts-jungkook",
+  "name": "田正果",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-bts-jungkook.mintpth",
+  "size": 55224046,
+  "sha256": "28d8c8dbb0716ddd9af495b22a0cb50c4aac9632bc34e7b08fe546d8dd22e7de",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-44.mintpth"
+ },
+ {
+  "id": "idol-bts-rm",
+  "name": "金楠峻",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-bts-rm.mintpth",
+  "size": 56231237,
+  "sha256": "0e021aa6745fe6a1c7fc43b5c62d315dc080741c7b173a2cb3c18881672c1c35",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-45.mintpth"
+ },
+ {
+  "id": "idol-bts-suga-rap",
+  "name": "闵允祺",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-bts-suga-rap.mintpth",
+  "size": 55223017,
+  "sha256": "3d4103f0db9be5b2c70c9c7b17415ad82e5e0732d1599a331961f97bfff5cb44",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-46.mintpth"
+ },
+ {
+  "id": "idol-bts-v-taehyung",
+  "name": "金泰珩",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-bts-v-taehyung.mintpth",
+  "size": 56265448,
+  "sha256": "060a0ae08f162559d7596083bcbfecabc65c23aa614b80fdefc4bf354b3a09a0",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-47.mintpth"
+ },
+ {
+  "id": "idol-exo-baekhyun",
+  "name": "卞泊贤",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-exo-baekhyun.mintpth",
+  "size": 55224046,
+  "sha256": "523beb40ac7681ba450032aa94022b333b93693e6032ecbb3098b0dd80a08831",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-48.mintpth"
+ },
+ {
+  "id": "idol-exo-chanyeol-sing",
+  "name": "朴灿列·唱",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-exo-chanyeol-sing.mintpth",
+  "size": 57584719,
+  "sha256": "a1d27ebab62cdb1ee1daf5a0d548f67790565d46e5a97f1c06cd97e71b42747d",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-49.mintpth"
+ },
+ {
+  "id": "idol-exo-chanyeol-rap",
+  "name": "朴灿列·说唱",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-exo-chanyeol-rap.mintpth",
+  "size": 55225904,
+  "sha256": "f33e849aaa688eba0b6f1f8e7c3614e3085afe1d3a4a1cd5374f7fd34586e8b1",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-50.mintpth"
+ },
+ {
+  "id": "idol-exo-chen",
+  "name": "金钟达",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-exo-chen.mintpth",
+  "size": 55193082,
+  "sha256": "b0eaf78beca910de1643fa5e5efe6f3ca09b7edb18fa3c3ff93d94d4390ae817",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-51.mintpth"
+ },
+ {
+  "id": "idol-exo-d-o",
+  "name": "都景修",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-exo-d-o.mintpth",
+  "size": 55193080,
+  "sha256": "4907163de4717fcc5b8a108eec99e72ab9d6ef40739761c1c497460ea02b32af",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-52.mintpth"
+ },
+ {
+  "id": "idol-exo-kai",
+  "name": "金钟任",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-exo-kai.mintpth",
+  "size": 57588717,
+  "sha256": "358b7c14abb79790a220a8fc0722acc0190008db85557645d8642c5f5eb7a8f6",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-53.mintpth"
+ },
+ {
+  "id": "idol-exo-lay",
+  "name": "张艺星",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-exo-lay.mintpth",
+  "size": 55192493,
+  "sha256": "4bdc871af8348e35e7354f5004ca4c4ed85c88099fe46d73153798682e411c45",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-54.mintpth"
+ },
+ {
+  "id": "idol-exo-sehun",
+  "name": "吴世熏",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-exo-sehun.mintpth",
+  "size": 55224499,
+  "sha256": "57ed12d9c9ad3dd212c1315aea8d220a5cc2dc8b5f311d5f75f8ba5e3caf76f0",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-55.mintpth"
+ },
+ {
+  "id": "idol-exo-suho",
+  "name": "金峻勉",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-exo-suho.mintpth",
+  "size": 55193082,
+  "sha256": "0628054e35272872249c6507c181ac722e3048172a3c9710b1a8e83b09cc8843",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-56.mintpth"
+ },
+ {
+  "id": "idol-exo-xiumin",
+  "name": "金玟熙",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-exo-xiumin.mintpth",
+  "size": 55216724,
+  "sha256": "718d67b24657b2c67d0a09549a6fcb01f43f145347cada97a0323b273679b18d",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-57.mintpth"
+ },
+ {
+  "id": "idol-nct-doyoung",
+  "name": "金道瑛",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-nct-doyoung.mintpth",
+  "size": 55029272,
+  "sha256": "8134066cde94952d52c2136a1ec76be17446548d36c8db2b68ef15518ed94ebb",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-58.mintpth"
+ },
+ {
+  "id": "idol-nct-haechan",
+  "name": "李凯灿",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-nct-haechan.mintpth",
+  "size": 55029272,
+  "sha256": "7046b8a473bd29e70519ec5ee3f917f4710797ebce3eae1c8a248636af626441",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-59.mintpth"
+ },
+ {
+  "id": "idol-nct-jaehyun",
+  "name": "郑宰玹",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-nct-jaehyun.mintpth",
+  "size": 55026401,
+  "sha256": "b33522fb8a1b0f594c2d1948c2a1c16aee3bc6ecd53a52098c8c865d2ddb14d8",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-60.mintpth"
+ },
+ {
+  "id": "idol-nct-jaemin",
+  "name": "罗在玟",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-nct-jaemin.mintpth",
+  "size": 55028811,
+  "sha256": "be430aa9929350cec54919301954cd6492a652cb290ef90d352730b9f45d499a",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-61.mintpth"
+ },
+ {
+  "id": "idol-nct-jeno",
+  "name": "李帝弩",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-nct-jeno.mintpth",
+  "size": 55027889,
+  "sha256": "8331b5af663ae0bc5929531045ff527a81179bbffa2f28b64df8eba2cca51275",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-62.mintpth"
+ },
+ {
+  "id": "idol-nct-mark",
+  "name": "李敏珩",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-nct-mark.mintpth",
+  "size": 55027889,
+  "sha256": "d248511038bc6864ba898aced48f2488d511ba0ffb5356e75c42d426d651a6ad",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-63.mintpth"
+ },
+ {
+  "id": "idol-nct-wayv-kun",
+  "name": "钱琨",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-nct-wayv-kun.mintpth",
+  "size": 55217156,
+  "sha256": "a894720a83e8047654231caa4c004e8fd9d9465d3472a30026066b4e1a71a05c",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-64.mintpth"
+ },
+ {
+  "id": "idol-nct-wayv-winwin",
+  "name": "董思澄",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-nct-wayv-winwin.mintpth",
+  "size": 57589625,
+  "sha256": "c4ca71c02bf4b0cbd08fe29e29575aad91b055c94918dfd1ec92d14eeb91955a",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-65.mintpth"
+ },
+ {
+  "id": "idol-nct-wayv-xiaojun",
+  "name": "肖德骏",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-nct-wayv-xiaojun.mintpth",
+  "size": 55225411,
+  "sha256": "9a664b3e3c19394a4c53421cfcb9c987ae9b2939f779b56c6bab09b887ec27c5",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-66.mintpth"
+ },
+ {
+  "id": "idol-nct-wayv-yangyang",
+  "name": "刘洋扬",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-nct-wayv-yangyang.mintpth",
+  "size": 57588707,
+  "sha256": "a0b6a39f2f92886bbc8cd1777fcad4ce07a1612a3a4823480221baca6dfccccb",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-67.mintpth"
+ },
+ {
+  "id": "idol-seventeen-dino",
+  "name": "李灿辰",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-seventeen-dino.mintpth",
+  "size": 57584242,
+  "sha256": "fb0a7f37a8796f96acd9dc79382337eec3e69f0f66400b02463a39d0c094f4e2",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-68.mintpth"
+ },
+ {
+  "id": "idol-seventeen-dk",
+  "name": "李硕玟",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-seventeen-dk.mintpth",
+  "size": 57582740,
+  "sha256": "a47080206586da4ccacf57778107577ef81f6962e77d3518b9a64f612f99f2d1",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-69.mintpth"
+ },
+ {
+  "id": "idol-seventeen-hoshi",
+  "name": "权顺熙",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-seventeen-hoshi.mintpth",
+  "size": 57584705,
+  "sha256": "5f31d3f4c1949ef1e409e09f8258e4925216a8844026b72358e775bdc1398904",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-70.mintpth"
+ },
+ {
+  "id": "idol-seventeen-jeonghan",
+  "name": "尹净翰",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-seventeen-jeonghan.mintpth",
+  "size": 57586094,
+  "sha256": "13c9cfbce07df2295c77964928a447cd5caf14e23d9156831fecf0a452119abf",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-71.mintpth"
+ },
+ {
+  "id": "idol-seventeen-joshua",
+  "name": "洪知绣",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-seventeen-joshua.mintpth",
+  "size": 57585168,
+  "sha256": "f134153a2f6da685c122acee5dda5ac9f35fd7f96cea279a1c4c0ab3162767b2",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-72.mintpth"
+ },
+ {
+  "id": "idol-seventeen-jun",
+  "name": "闻峻辉",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-seventeen-jun.mintpth",
+  "size": 57583779,
+  "sha256": "e3fe6c2d428878d1066d8fe63055174870085f45bae528918f79bada0caefb89",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-73.mintpth"
+ },
+ {
+  "id": "idol-seventeen-mingyu",
+  "name": "金玟奎",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-seventeen-mingyu.mintpth",
+  "size": 57585168,
+  "sha256": "3f84e54e1106b95ec6323335460a64a5136e575af2f4fed295c26ce4282625a0",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-74.mintpth"
+ },
+ {
+  "id": "idol-seventeen-s-coups",
+  "name": "崔盛哲",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-seventeen-s-coups.mintpth",
+  "size": 57585631,
+  "sha256": "19177843de2ebf0091628290a70079f613d96a00c326df3ecc2aeedd1dcf2543",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-75.mintpth"
+ },
+ {
+  "id": "idol-seventeen-seungkwan",
+  "name": "夫盛宽",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-seventeen-seungkwan.mintpth",
+  "size": 57586557,
+  "sha256": "410655adbaf4ebbc70875b82dc8150771c415a5ae7072c5177a4c64162ac29da",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-76.mintpth"
+ },
+ {
+  "id": "idol-seventeen-the8",
+  "name": "徐明皓",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-seventeen-the8.mintpth",
+  "size": 57584242,
+  "sha256": "dc54a1e41702e915517175d024840fc3f221a1fd5a7138843939461b0ca4d3a9",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-77.mintpth"
+ },
+ {
+  "id": "idol-seventeen-vernon",
+  "name": "崔瀚帅",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-seventeen-vernon.mintpth",
+  "size": 57585168,
+  "sha256": "f57714bc132a495c881fe1d92864bef7067ae4be946cbe9b33b61968bd59b158",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-78.mintpth"
+ },
+ {
+  "id": "idol-seventeen-wonwoo",
+  "name": "全沅佑",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-seventeen-wonwoo.mintpth",
+  "size": 57585168,
+  "sha256": "58a692e5eae4669d90c18a57a1e8874f9d10dfada16b49174fb76db2c4a8ceb5",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-79.mintpth"
+ },
+ {
+  "id": "idol-seventeen-woozi",
+  "name": "李知熏",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-seventeen-woozi.mintpth",
+  "size": 57584705,
+  "sha256": "24451918735af9d4839924df1b13d63f4f09bda0990943752b18ccec5e57a7d5",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-80.mintpth"
+ },
+ {
+  "id": "idol-stray-kids-bang",
+  "name": "方灿辰",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-stray-kids-bang.mintpth",
+  "size": 55027449,
+  "sha256": "d6fa2dec5c1cc404a57113797f1c3fa0b982930a18cd1c1032493c57518665e1",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-81.mintpth"
+ },
+ {
+  "id": "idol-stray-kids-felix-low",
+  "name": "李龙复",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-stray-kids-felix-low.mintpth",
+  "size": 55224527,
+  "sha256": "12f78c15cb1782268d0e6684aaca94275d3a440e11f85eb1c6a690b14f23af67",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-82.mintpth"
+ },
+ {
+  "id": "idol-stray-kids-han",
+  "name": "韩智诚",
+  "series": "爱豆系列",
+  "tier": "plus",
+  "file": "idol-stray-kids-han.mintpth",
+  "size": 55027442,
+  "sha256": "5d6a60adf5e093e91adc6704b63a166d8eaa0ec6c22a36e5986abce4cbd087ae",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-idol/idol-83.mintpth"
+ },
+ {
+  "id": "myntheon-mint",
+  "name": "Mint",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "mint.mintpth",
+  "size": 57576801,
+  "sha256": "26617243d0e27d7564671975def8c6495c709b0488de6d63e33bb4436e495cf6",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/mint.mintpth"
+ },
+ {
+  "id": "aria",
+  "name": "Aria",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "aria.mintpth",
+  "size": 55186086,
+  "sha256": "ccd065850cd74d44856b2f5c62f304ebf02fd7b03ccd938164c9bd45f649e207",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/aria.mintpth"
+ },
+ {
+  "id": "lyra",
+  "name": "Lyra",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "lyra.mintpth",
+  "size": 57545972,
+  "sha256": "68a2b17a54495dd26d2cde579fe9ddd501bbc83117564090319c9b5f2cbd1a66",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/lyra.mintpth"
+ },
+ {
+  "id": "vesper",
+  "name": "Vesper",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "vesper.mintpth",
+  "size": 57545973,
+  "sha256": "f1bbe42a8b911f148ff6ca307ef56d1671a72032d41bce7bdc5dd0f7d87bbadf",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/vesper.mintpth"
+ },
+ {
+  "id": "nocturne",
+  "name": "Nocturne",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "nocturne.mintpth",
+  "size": 55224036,
+  "sha256": "2150ec319fe4cef833b5c76e26c371411c07cde84b1496fd616067f42ebf8641",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/nocturne.mintpth"
+ },
+ {
+  "id": "muse",
+  "name": "Muse",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "muse.mintpth",
+  "size": 57580600,
+  "sha256": "ae5f2a520b2ca737d5c8ba289259e1fb386350e95290fe3f38ef32f70fe4fb72",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/muse.mintpth"
+ },
+ {
+  "id": "luna",
+  "name": "Luna",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "luna.mintpth",
+  "size": 57584804,
+  "sha256": "ac68a9f8186187b8f3e77039a6fd21c4c2faaebcc5b397669c2ef49911ba83e4",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/luna.mintpth"
+ },
+ {
+  "id": "reverie",
+  "name": "Reverie",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "reverie.mintpth",
+  "size": 57580606,
+  "sha256": "246f66db20381f87259deeb57d06c6444a51272e0d41b0d3d0668c5ee0cc229a",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/reverie.mintpth"
+ },
+ {
+  "id": "celeste",
+  "name": "Celeste",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "celeste.mintpth",
+  "size": 57582446,
+  "sha256": "2da25af06bd0dcf5f64f0ac4535937c5b38955efa6503a81816a6600ada50cb0",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/celeste.mintpth"
+ },
+ {
+  "id": "serenade",
+  "name": "Serenade",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "serenade.mintpth",
+  "size": 57551791,
+  "sha256": "f812cffd1b1cabc7e902389f87f585ee9287ad02100c4723ef1f31f8e7a23f4f",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/serenade.mintpth"
+ },
+ {
+  "id": "siren",
+  "name": "Siren",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "siren.mintpth",
+  "size": 57579222,
+  "sha256": "04759ef2b9b6352c961046e617419e6769c46d7aa8bee06033fb973533001a1d",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/siren.mintpth"
+ },
+ {
+  "id": "sonata",
+  "name": "Sonata",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "sonata.mintpth",
+  "size": 55216594,
+  "sha256": "960a9062fee593dc40ccc244cc3e282bf68af320d90fd871796fc283427eaf57",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/sonata.mintpth"
+ },
+ {
+  "id": "eos",
+  "name": "Eos",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "eos.mintpth",
+  "size": 57546418,
+  "sha256": "92f586c59ccc33529c76b21daaebf43de5970c94299924bab37d2d0f508ad23d",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/eos.mintpth"
+ },
+ {
+  "id": "myntheon-thalia",
+  "name": "Thalia",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "myntheon-thalia.mintpth",
+  "size": 55218560,
+  "sha256": "d36e454e7c4d3eedb1e0765cc24423ad1156adbc93ccc362d0cfc8a33612568b",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/myntheon-thalia.mintpth"
+ },
+ {
+  "id": "myntheon-selene",
+  "name": "Selene",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "myntheon-selene.mintpth",
+  "size": 57546437,
+  "sha256": "ca2d46256bf6ea246f43130cbc6fb456e841f8b9370d0c1bd919986fb1ce0880",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/myntheon-selene.mintpth"
+ },
+ {
+  "id": "myntheon-aurora",
+  "name": "Aurora",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "myntheon-aurora.mintpth",
+  "size": 57576944,
+  "sha256": "1a2f87524003f8a2559c672d60c38fbabd1be3203b84a8366ccef07d29dc79e6",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/myntheon-aurora.mintpth"
+ },
+ {
+  "id": "abbott-qiqi",
+  "name": "奇奇",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-qiqi.mintpth",
+  "size": 55216596,
+  "sha256": "2a6d51b2e4e7fbae6d9a0ec3c663facc1526d4edc4e6e3cf9e702c6078d5e3c4",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-qiqi.mintpth"
+ },
+ {
+  "id": "abbott-momo",
+  "name": "沫沫",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-momo.mintpth",
+  "size": 55187135,
+  "sha256": "7f76b2dba6cde2b02ea5f3bf51236013ce90f0cb790d4062273a221f60e55698",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-momo.mintpth"
+ },
+ {
+  "id": "abbott-chuchu",
+  "name": "初初",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-chuchu.mintpth",
+  "size": 55186688,
+  "sha256": "72e91e13bb776133a78c462a945b3ce153735fd207b6e5e4ab237f27e0909555",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-chuchu.mintpth"
+ },
+ {
+  "id": "abbott-diandian",
+  "name": "点点",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-diandian.mintpth",
+  "size": 55218560,
+  "sha256": "f6f1a7c9a8f4ef83d04112317170743bd21ab646b56f613dd7292e880cffb08d",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-diandian.mintpth"
+ },
+ {
+  "id": "abbott-keke",
+  "name": "可可",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-keke.mintpth",
+  "size": 55219468,
+  "sha256": "4e42075ef505a7bcf04a3599b2763c4ec3f4b57b3a1508805fc02e0c276dfafc",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-keke.mintpth"
+ },
+ {
+  "id": "abbott-linlin",
+  "name": "琳琳",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-linlin.mintpth",
+  "size": 55186093,
+  "sha256": "564c9b3969f5f37325fcd790d587373867a19091902f056cb6ac695b36f24ba0",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-linlin.mintpth"
+ },
+ {
+  "id": "abbott-ranran",
+  "name": "冉冉",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-ranran.mintpth",
+  "size": 55186089,
+  "sha256": "a8992251125127a37bb376f2c4b714e855a756dd9331ed0c0c00eed4dc54cc71",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-ranran.mintpth"
+ },
+ {
+  "id": "abbott-nuannuan",
+  "name": "暖暖",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-nuannuan.mintpth",
+  "size": 55223002,
+  "sha256": "bbc72179e3346ad4e19fa852dc63e4a5ac2a9a32453cb2d19da3be48e9ed7cb1",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-nuannuan.mintpth"
+ },
+ {
+  "id": "keruan-guaiguai",
+  "name": "乖乖",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "keruan-guaiguai.mintpth",
+  "size": 55225414,
+  "sha256": "bfe6d301b836d79b0acffbce367204c42fce09023fcaf9e1cee1ab05240e5bf4",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/keruan-guaiguai.mintpth"
+ },
+ {
+  "id": "keruan-liehuo",
+  "name": "烈火",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "keruan-liehuo.mintpth",
+  "size": 55186677,
+  "sha256": "3e03efa01d056c27797c87c63edde113851ab746c4cf35e87e585153d229eea6",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/keruan-liehuo.mintpth"
+ },
+ {
+  "id": "keruan-huitian",
+  "name": "辉甜",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "keruan-huitian.mintpth",
+  "size": 55186674,
+  "sha256": "731b7911fe89d5f40ac1ea7e1a68910b5b62729c536735c8e3accf645890e39b",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/keruan-huitian.mintpth"
+ },
+ {
+  "id": "keruan-suqiong",
+  "name": "酥穹",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "keruan-suqiong.mintpth",
+  "size": 55210381,
+  "sha256": "b2078685c5ab258471b3498c77fb83b993ddd55ede7ac548f69dd5858d9dbcb2",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/keruan-suqiong.mintpth"
+ },
+ {
+  "id": "keruan-yatu",
+  "name": "芽兔",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "keruan-yatu.mintpth",
+  "size": 55186673,
+  "sha256": "bc9b59be6ab43d2e162d3eb5314eca1a51da01a6a4c32bfbc4739a2d05c506a5",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/keruan-yatu.mintpth"
+ },
+ {
+  "id": "keruan-yiyi",
+  "name": "依依",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "keruan-yiyi.mintpth",
+  "size": 54990524,
+  "sha256": "976b251de4cb3f84f78bfaeb798bfd4464ed65f4fe9ea7276c8adbe4a3245648",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/keruan-yiyi.mintpth"
+ },
+ {
+  "id": "abbott-77",
+  "name": "七七",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-77.mintpth",
+  "size": 55216594,
+  "sha256": "07c78e4bd8036ab9cc29fdaf8155905fc190f401563995a22f20ffb7c478a906",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-77.mintpth"
+ },
+ {
+  "id": "abbott-rumeng",
+  "name": "如梦",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-rumeng.mintpth",
+  "size": 55210379,
+  "sha256": "62a5971a2b2d47810cd8e81191fc8ae257a7fa856968dff611eba51eb116546a",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-rumeng.mintpth"
+ },
+ {
+  "id": "abbott-yuanyuan",
+  "name": "媛媛",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-yuanyuan.mintpth",
+  "size": 55187138,
+  "sha256": "898fa96422af92cd0538572bd913a7a9a53354e10024f703892e1712ae6a3d52",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-yuanyuan.mintpth"
+ },
+ {
+  "id": "abbott-ningning",
+  "name": "宁宁",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-ningning.mintpth",
+  "size": 55219930,
+  "sha256": "bba245b351e297fc899271a9529568c49eaeac5871c2fe93152fdb2d8667cd4c",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-ningning.mintpth"
+ },
+ {
+  "id": "abbott-hanmei",
+  "name": "寒妹",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-hanmei.mintpth",
+  "size": 55218551,
+  "sha256": "261bab23b446e1db3b5658cd8151bd0e24ca29038fb744e4b34ea52d785eec82",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-hanmei.mintpth"
+ },
+ {
+  "id": "abbott-xiaoxingyun",
+  "name": "小幸运",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-xiaoxingyun.mintpth",
+  "size": 55187147,
+  "sha256": "f8b5d5b48f31ad886c5033f1648d77ae0aa8b5f4a1a20ade04bd894b1055db1f",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-xiaoxingyun.mintpth"
+ },
+ {
+  "id": "abbott-xiaocai",
+  "name": "小菜",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-xiaocai.mintpth",
+  "size": 55186091,
+  "sha256": "16008727f6fa3eac215f81afdec05b2232e6d4c8f1fedeeeb781a7520f1ccee6",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-xiaocai.mintpth"
+ },
+ {
+  "id": "abbott-butian",
+  "name": "布甜",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-butian.mintpth",
+  "size": 55210315,
+  "sha256": "261aeb810266e72e850a21cbc63458612b83c25bc9bd1c773c3e65324398203a",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-butian.mintpth"
+ },
+ {
+  "id": "abbott-yiyu",
+  "name": "忆雨",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-yiyu.mintpth",
+  "size": 55218090,
+  "sha256": "5d77db84c45c249058fd43d3aad6e2ea5f90af4dfb2c067e4d55984f84fd95ff",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-yiyu.mintpth"
+ },
+ {
+  "id": "abbott-wenwen",
+  "name": "文文",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-wenwen.mintpth",
+  "size": 55028892,
+  "sha256": "2aac547bfde0714303e0c2f3adb2cde62c4dff0a51e35fc79592446ec694bae5",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-wenwen.mintpth"
+ },
+ {
+  "id": "abbott-luoluo",
+  "name": "洛洛",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-luoluo.mintpth",
+  "size": 55210315,
+  "sha256": "188ff0263532568b8b6f0754c76fe06b23cb11b2c47a6c99f6e45592ea92b8f4",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-luoluo.mintpth"
+ },
+ {
+  "id": "abbott-huihui",
+  "name": "灰灰",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-huihui.mintpth",
+  "size": 55224951,
+  "sha256": "e4de4ae7baa197a799cab0859f99e937c5a111fdb25d1aea27a4c4a147f6e292",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-huihui.mintpth"
+ },
+ {
+  "id": "abbott-yanhua",
+  "name": "烟华",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-yanhua.mintpth",
+  "size": 55210379,
+  "sha256": "720ba44f0c6dfb0c151086be7dd00447158dafe4dcf9747507aac73b92a71066",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-yanhua.mintpth"
+ },
+ {
+  "id": "abbott-hupo",
+  "name": "琥珀",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-hupo.mintpth",
+  "size": 55186675,
+  "sha256": "1abb66a2bd8cd049a8f24da3298fb8efe308992e8d5737d9732782479471044f",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-hupo.mintpth"
+ },
+ {
+  "id": "abbott-hehe",
+  "name": "禾禾",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-hehe.mintpth",
+  "size": 55218549,
+  "sha256": "10675ba44b850192fde2d4a593fdd86516e0cb5a8dfa92874b541fa70259985b",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-hehe.mintpth"
+ },
+ {
+  "id": "abbott-lili",
+  "name": "粒粒",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-lili.mintpth",
+  "size": 55219926,
+  "sha256": "8e6604342dc7a038a68830ff2390f336f257fb314e18d30d821c08c75d44af62",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-lili.mintpth"
+ },
+ {
+  "id": "abbott-tangguo",
+  "name": "糖果",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-tangguo.mintpth",
+  "size": 55221306,
+  "sha256": "8925eed885ed5dc28fa8952848b9d2c55f80e5fb7344e31314f108a3974fb629",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-tangguo.mintpth"
+ },
+ {
+  "id": "abbott-caomei",
+  "name": "草莓",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-caomei.mintpth",
+  "size": 55216715,
+  "sha256": "c7ed83a92777a7e6bb9e21dcaa2e85a99e17a8bbcaf1d92a058004b5f8b369ea",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-caomei.mintpth"
+ },
+ {
+  "id": "abbott-ruanlei",
+  "name": "软肋",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-ruanlei.mintpth",
+  "size": 55210380,
+  "sha256": "9fdbc2d96b1b85e1fc3115f3405c1340c5bbaac9c415e9d513fe74e3858a499e",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-ruanlei.mintpth"
+ },
+ {
+  "id": "abbott-huiji",
+  "name": "辉姬",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-huiji.mintpth",
+  "size": 55217632,
+  "sha256": "2dac8f5909f212528c98ffa1f80c25e8b7d9ea69ff42fd2f24c63a3d0f6b1e1c",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-huiji.mintpth"
+ },
+ {
+  "id": "abbott-adiao",
+  "name": "阿刁",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-adiao.mintpth",
+  "size": 55224950,
+  "sha256": "0820cf33617347069f70070cdb86d5e4d88d8c5f18076298842bdc2d7f9ea7b2",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-adiao.mintpth"
+ },
+ {
+  "id": "abbott-amiao",
+  "name": "阿喵",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-amiao.mintpth",
+  "size": 55222222,
+  "sha256": "a1c2ef103377dd9ccc1591351f374ff52608ad1fda524c1ff6e68266abeaf1b9",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-amiao.mintpth"
+ },
+ {
+  "id": "abbott-ajin",
+  "name": "阿金",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-ajin.mintpth",
+  "size": 55187134,
+  "sha256": "9eebde3e092bbdc8ccbf8e82ceb51aad2d32f7cde7756637a4ee2dfbe329247d",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-ajin.mintpth"
+ },
+ {
+  "id": "abbott-jingjing",
+  "name": "静静",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-jingjing.mintpth",
+  "size": 55210381,
+  "sha256": "9262c2fbfb476204e91d5bff6e6f79ce201c070125410a28055aeec413e849df",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-jingjing.mintpth"
+ },
+ {
+  "id": "abbott-jinling",
+  "name": "金玲",
+  "series": "abbott 风系列",
+  "tier": "pro",
+  "file": "abbott-jinling.mintpth",
+  "size": 57545846,
+  "sha256": "34d2f6f24ea3e1229220bdd63008b8d7fc434d3a173a35a58255d00564749be9",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-jinling.mintpth"
+ },
+ {
+  "id": "mengmei-xinyu",
+  "name": "忻雨",
+  "series": "萌妹系列",
+  "tier": "pro",
+  "file": "mengmei-xinyu.mintpth",
+  "size": 110292244,
+  "sha256": "b3b4f48d307c70c1675cba95fdf1b8e50ee30aba7df6853b129c5597f51f1ad5",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-xinyu.mintpth"
+ },
+ {
+  "id": "mengmei-xuexin",
+  "name": "雪馨",
+  "series": "萌妹系列",
+  "tier": "pro",
+  "file": "mengmei-xuexin.mintpth",
+  "size": 115010837,
+  "sha256": "699d75e0da709522c540be2427f519aabe3f7150e5bfee1fc1d2b797d1fabc38",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-xuexin.mintpth"
+ },
+ {
+  "id": "mengmei-yintao",
+  "name": "茵桃",
+  "series": "萌妹系列",
+  "tier": "pro",
+  "file": "mengmei-yintao.mintpth",
+  "size": 110292245,
+  "sha256": "00d20190c760fddc23079e5c209f78fc0757a0942a299b6063f1fba9ae08edce",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-yintao.mintpth"
+ },
+ {
+  "id": "mengmei-yueying",
+  "name": "月莹",
+  "series": "萌妹系列",
+  "tier": "pro",
+  "file": "mengmei-yueying.mintpth",
+  "size": 115010838,
+  "sha256": "45680a5c7e985a36738a6e2fc12ad4e8f9017b34abebb15398abfb9c0cc255c9",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-yueying.mintpth"
+ },
+ {
+  "id": "mengmei-biubiu",
+  "name": "biubiu",
+  "series": "萌妹系列",
+  "tier": "pro",
+  "file": "mengmei-biubiu.mintpth",
+  "size": 110292245,
+  "sha256": "f41657693412c64a59ebf482dc1498cbf2a9b8366c4bd782e09d219057b1e0a2",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-biubiu.mintpth"
+ },
+ {
+  "id": "mengmei-abing",
+  "name": "阿饼",
+  "series": "萌妹系列",
+  "tier": "pro",
+  "file": "mengmei-abing.mintpth",
+  "size": 110292244,
+  "sha256": "5b63a81fc6a57d21597cf7ed1415193184347a2849ab16cd78fd415df407757c",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-abing.mintpth"
+ },
+ {
+  "id": "mengmei-buchixiangcai",
+  "name": "不吃香菜",
+  "series": "萌妹系列",
+  "tier": "pro",
+  "file": "mengmei-buchixiangcai.mintpth",
+  "size": 115010856,
+  "sha256": "ebc31259d080274d04a131bdb80e183ed362690845527202d45ebffcad574952",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-buchixiangcai.mintpth"
+ },
+ {
+  "id": "mengmei-duoduo",
+  "name": "哆哆",
+  "series": "萌妹系列",
+  "tier": "pro",
+  "file": "mengmei-duoduo.mintpth",
+  "size": 115010837,
+  "sha256": "fb345b5365958febbc625b03ce99e5c7bfc585d2faa18838bd0f0df60746834f",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-duoduo.mintpth"
+ },
+ {
+  "id": "mengmei-mengjie",
+  "name": "梦婕",
+  "series": "萌妹系列",
+  "tier": "pro",
+  "file": "mengmei-mengjie.mintpth",
+  "size": 115010838,
+  "sha256": "bb3e21f1ec7e5ca9535d9e5e4098e842f5c43cbb88d5d584411138f00855b2b4",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-mengjie.mintpth"
+ },
+ {
+  "id": "mengmei-qianmei",
+  "name": "茜梅",
+  "series": "萌妹系列",
+  "tier": "pro",
+  "file": "mengmei-qianmei.mintpth",
+  "size": 110292246,
+  "sha256": "531d9c1c12c889b488fb6f08d2f2beace7a77e55e09934c4a259625a99182d65",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-qianmei.mintpth"
+ },
+ {
+  "id": "mengmei-rourou",
+  "name": "柔柔",
+  "series": "萌妹系列",
+  "tier": "pro",
+  "file": "mengmei-rourou.mintpth",
+  "size": 110292245,
+  "sha256": "66805bc186c9ce064b864fb062a6fbf785ad44485345ef489635c34bae148e36",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-rourou.mintpth"
+ },
+ {
+  "id": "mengmei-tianxin",
+  "name": "甜芯",
+  "series": "萌妹系列",
+  "tier": "pro",
+  "file": "mengmei-tianxin.mintpth",
+  "size": 115010838,
+  "sha256": "a8980febb0e15f04614ea8cab9f9ccdbb70de796b22a747a6c5973dfe93466bc",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-tianxin.mintpth"
+ },
+ {
+  "id": "mengmei-wanzi",
+  "name": "丸子",
+  "series": "萌妹系列",
+  "tier": "pro",
+  "file": "mengmei-wanzi.mintpth",
+  "size": 110292244,
+  "sha256": "81efed47d83f7c5cfb4b18fb7fbde9844ce06217f6512de1b537b4b079be4a49",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-wanzi.mintpth"
+ },
+ {
+  "id": "mengmei-xiaoxiao",
+  "name": "潇潇",
+  "series": "萌妹系列",
+  "tier": "pro",
+  "file": "mengmei-xiaoxiao.mintpth",
+  "size": 115010839,
+  "sha256": "26ca9aeaababfd9e92035e23dc0a5ee3bea5c04036f107ecaca75029a9e8ed79",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-xiaoxiao.mintpth"
+ },
+ {
+  "id": "mengmei-xiaolan",
+  "name": "小蓝",
+  "series": "萌妹系列",
+  "tier": "pro",
+  "file": "mengmei-xiaolan.mintpth",
+  "size": 110292246,
+  "sha256": "3a5191a3562fadaae6f3504a5681c804b788c40f61e7c2bf10cc467a64075ba8",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-xiaolan.mintpth"
+ },
+ {
+  "id": "mengmei-xiaoning",
+  "name": "小凝",
+  "series": "萌妹系列",
+  "tier": "pro",
+  "file": "mengmei-xiaoning.mintpth",
+  "size": 110292247,
+  "sha256": "914d56f7bae2830c05c211fa0792302954fa400cdbf85ea7328b7dc5c073f588",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-xiaoning.mintpth"
+ },
+ {
+  "id": "mengmei-xiaomeng",
+  "name": "晓萌",
+  "series": "萌妹系列",
+  "tier": "pro",
+  "file": "mengmei-xiaomeng.mintpth",
+  "size": 110292247,
+  "sha256": "76b2ab3f15b7a85d6bb5147243098dabbe8f61e507ce6435f354b7ea68e96876",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-xiaomeng.mintpth"
+ },
+ {
+  "id": "daixiaoju-lulu",
+  "name": "露露",
+  "series": "呆小橘系列",
+  "tier": "pro",
+  "file": "daixiaoju-lulu.mintpth",
+  "size": 57582296,
+  "sha256": "c924d310192ffd6eb6b87357ddf0aff006a99517467c3e9873ab6a223cdf6dc6",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-daixiaoju/daixiaoju-lulu.mintpth"
+ },
+ {
+  "id": "daixiaoju-koukou",
+  "name": "蔻蔻",
+  "series": "呆小橘系列",
+  "tier": "pro",
+  "file": "daixiaoju-koukou.mintpth",
+  "size": 57553064,
+  "sha256": "c45a42c1bfded62281133c8a67ed8dbaedf2cd4305ff02a4c62c7c6d0644e73a",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-daixiaoju/daixiaoju-koukou.mintpth"
+ },
+ {
+  "id": "daixiaoju-beibei",
+  "name": "贝贝",
+  "series": "呆小橘系列",
+  "tier": "pro",
+  "file": "daixiaoju-beibei.mintpth",
+  "size": 57584254,
+  "sha256": "a056ab3980dd48d8c80af72311e27e1956ed98084b204a1595aa49df7a1ca9d3",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-daixiaoju/daixiaoju-beibei.mintpth"
+ },
+ {
+  "id": "daixiaoju-tangtang",
+  "name": "糖糖",
+  "series": "呆小橘系列",
+  "tier": "pro",
+  "file": "daixiaoju-tangtang.mintpth",
+  "size": 55193540,
+  "sha256": "cfaae08a09855c6dccb0bb22b6db2ed1123de79597185f687ff16743b40cc7a8",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-daixiaoju/daixiaoju-tangtang.mintpth"
+ }
+]
