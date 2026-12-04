@@ -21,3 +21,9 @@
 ## English
 
 Encrypted voice packs for [Mintaria](https://github.com/Link2theWorld/Mintaria) Plus and Pro members. Download a `.mintpth` file, open Mintaria and click 一键导入 (Quick import) in the voice library. A pack only works on an account with access to that voice.
+
+## 联系 · Contact
+
+问题和建议请提 [Issue](https://github.com/Link2theWorld/Mintaria-Voices/issues)，也欢迎 Pull Request；其他事情请发邮件到 [i@fand.dev](mailto:i@fand.dev)。
+
+Questions and suggestions: open an [issue](https://github.com/Link2theWorld/Mintaria-Voices/issues); pull requests are welcome. Anything else: [i@fand.dev](mailto:i@fand.dev).
