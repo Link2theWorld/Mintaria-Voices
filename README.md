@@ -19,7 +19,7 @@
 | 精品男声 | Plus | 20 | [plus-premium-male](https://github.com/Link2theWorld/Mintaria-Voices/releases/tag/plus-premium-male) |
 | 精品女声 | Plus | 62 | [plus-premium-female](https://github.com/Link2theWorld/Mintaria-Voices/releases/tag/plus-premium-female) |
 | 爱豆系列 | Plus | 83 | [plus-idol](https://github.com/Link2theWorld/Mintaria-Voices/releases/tag/plus-idol) |
-| Myntheon 系列 | Pro | 16 | [pro-myntheon](https://github.com/Link2theWorld/Mintaria-Voices/releases/tag/pro-myntheon) |
+| Myntheon 系列 | Pro | 17 | [pro-myntheon](https://github.com/Link2theWorld/Mintaria-Voices/releases/tag/pro-myntheon) |
 | abbott 风系列 | Pro | 39 | [pro-abbott](https://github.com/Link2theWorld/Mintaria-Voices/releases/tag/pro-abbott) |
 | 萌妹系列 | Pro | 17 | [pro-mengmei](https://github.com/Link2theWorld/Mintaria-Voices/releases/tag/pro-mengmei) |
 | 呆小橘系列 | Pro | 4 | [pro-daixiaoju](https://github.com/Link2theWorld/Mintaria-Voices/releases/tag/pro-daixiaoju) |

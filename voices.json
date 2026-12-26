@@ -1960,6 +1960,16 @@
   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/myntheon-aurora.mintpth"
  },
  {
+  "id": "myntheon-yaya",
+  "name": "芽芽",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "myntheon-yaya.mintpth",
+  "size": 57582293,
+  "sha256": "cae53122e315163356ffda6ed04a82f065d3a4679b4c0ad9ae7a01fc9fea6d34",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/myntheon-yaya.mintpth"
+ },
+ {
   "id": "abbott-qiqi",
   "name": "奇奇",
   "series": "abbott 风系列",
