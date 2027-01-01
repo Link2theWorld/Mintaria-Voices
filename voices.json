@@ -350,6 +350,28 @@
   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-wenqing.mintpth"
  },
  {
+  "id": "premium-male-peizhou",
+  "name": "裴舟",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-peizhou.mintpth",
+  "size": 69999515,
+  "sha256": "b4daf28dc84e173f3ebcf7859e946ac67dbc9c077edb35697d141e34a2378851",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-peizhou.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "premium-male-wenxu",
+  "name": "闻叙",
+  "series": "精品男声",
+  "tier": "plus",
+  "file": "premium-male-wenxu.mintpth",
+  "size": 69968111,
+  "sha256": "265bb67e3b96d883a48245253cc3f9e0f5253fe3c5f159057a54834a4ae0b8d6",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-male/premium-male-wenxu.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
   "id": "premium-female-huhu",
   "name": "呼呼",
   "series": "精品女声",
@@ -968,6 +990,160 @@
   "size": 57576937,
   "sha256": "d592758bb888618d8db05b52d56aabe52e0fb4856739ef258f3c164d2051a63c",
   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-male-bocai.mintpth"
+ },
+ {
+  "id": "premium-female-qingqian",
+  "name": "清浅",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-qingqian.mintpth",
+  "size": 69802913,
+  "sha256": "9e7b8fbeb9a7fb14b7c5fccf3b51fddcb92b7abb68ec8cba481f01f63a943770",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-qingqian.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "premium-female-chenlu",
+  "name": "晨露",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-chenlu.mintpth",
+  "size": 69802909,
+  "sha256": "74a68d8e1e8a5ea6fd8d080795788cdfe4c5654e2e445872904049def2c04a4a",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-chenlu.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "premium-female-qingge",
+  "name": "轻歌",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-qingge.mintpth",
+  "size": 69802909,
+  "sha256": "353e857a4a9d70ee01089c002f98cc4c4b3479e8fafb379a4bb032fdbb430924",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-qingge.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "premium-female-tangli",
+  "name": "棠梨",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-tangli.mintpth",
+  "size": 69803292,
+  "sha256": "92c93efad10191226e7152a300e60b8e4d9c0b6a4dcc14734d76d0aabe7a9659",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-tangli.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "premium-female-zhenyun",
+  "name": "枕云",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-zhenyun.mintpth",
+  "size": 72366735,
+  "sha256": "bd05d13a78cfcf6649ffe46e8f9f44200ff6e1c09c3f6c4ecc758a56c3439cd0",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-zhenyun.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "premium-female-zhixue",
+  "name": "枝雪",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-zhixue.mintpth",
+  "size": 72327872,
+  "sha256": "f0d7ad072ca41a048667fc2874f03494a7822f882152a824d2e4d962aadc3f97",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-zhixue.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "premium-female-yuetang",
+  "name": "月棠",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-yuetang.mintpth",
+  "size": 72359876,
+  "sha256": "342a3ab1bbfa5b20156e57003eb7dc6a23bc05308fc9e5fff0555bab49765ba0",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-yuetang.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "premium-female-weiguang",
+  "name": "微光",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-weiguang.mintpth",
+  "size": 69999521,
+  "sha256": "6701389759934e3d28e1a7b0884abde124758a650ae00dba950ad47fd8d4f647",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-weiguang.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "premium-female-qiushui",
+  "name": "秋水",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-qiushui.mintpth",
+  "size": 69992803,
+  "sha256": "9eed51a8e8e7d05f5c896a47a32b5566cf35f2d6d3a09df3618a5b99d2e70073",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-qiushui.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "premium-female-yingluo",
+  "name": "樱落",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-yingluo.mintpth",
+  "size": 69999519,
+  "sha256": "0011d91d8c0f84de060ca821479e55e2ea61c16791ebeca07e226f107c044978",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-yingluo.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "premium-female-linshen",
+  "name": "林深",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-linshen.mintpth",
+  "size": 69999519,
+  "sha256": "0f19e23709a32a453565ad08464d70d6cb54f69221858b8ba88f4b3556e4a3e4",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-linshen.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "premium-female-qingrou",
+  "name": "晴柔",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-qingrou.mintpth",
+  "size": 69999519,
+  "sha256": "17d859a2bbdac4d3d30d74f5602e50d06a8e67674d439dca680e625cebd3d3cc",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-qingrou.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "premium-female-chunmian",
+  "name": "春眠",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-chunmian.mintpth",
+  "size": 70002418,
+  "sha256": "33b42a9d656bd9943a94dfb780306becc3175db301ab2f9783a7057c02937789",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-chunmian.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "premium-female-tanyin",
+  "name": "檀音",
+  "series": "精品女声",
+  "tier": "plus",
+  "file": "premium-female-tanyin.mintpth",
+  "size": 69999517,
+  "sha256": "798d14f86d3d4ae012aabf0557719d1ada9a382f4e63379b15adcf552cb528f7",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/plus-premium-female/premium-female-tanyin.mintpth",
+  "min_version": "10.1.0"
  },
  {
   "id": "idol-aespa-karina",
@@ -1805,9 +1981,16 @@
   "series": "Myntheon 系列",
   "tier": "pro",
   "file": "mint.mintpth",
-  "size": 57576801,
-  "sha256": "26617243d0e27d7564671975def8c6495c709b0488de6d63e33bb4436e495cf6",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/mint.mintpth"
+  "size": 72359264,
+  "sha256": "d5c8dd266782300cb537f808144703441f936270ef68c98ad8f12f3435b6b807",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/mint.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "mint.mintpth",
+   "size": 57576801,
+   "sha256": "26617243d0e27d7564671975def8c6495c709b0488de6d63e33bb4436e495cf6",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/mint.mintpth"
+  }
  },
  {
   "id": "aria",
@@ -1815,9 +1998,16 @@
   "series": "Myntheon 系列",
   "tier": "pro",
   "file": "aria.mintpth",
-  "size": 55186086,
-  "sha256": "ccd065850cd74d44856b2f5c62f304ebf02fd7b03ccd938164c9bd45f649e207",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/aria.mintpth"
+  "size": 69968549,
+  "sha256": "92f925fc2072a10e00322f231d1cb4d989a28374fc6242e380d768125ced7ec4",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/aria.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "aria.mintpth",
+   "size": 55186086,
+   "sha256": "ccd065850cd74d44856b2f5c62f304ebf02fd7b03ccd938164c9bd45f649e207",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/aria.mintpth"
+  }
  },
  {
   "id": "lyra",
@@ -1825,9 +2015,16 @@
   "series": "Myntheon 系列",
   "tier": "pro",
   "file": "lyra.mintpth",
-  "size": 57545972,
-  "sha256": "68a2b17a54495dd26d2cde579fe9ddd501bbc83117564090319c9b5f2cbd1a66",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/lyra.mintpth"
+  "size": 72328435,
+  "sha256": "04b880500154c6ed3f9be1468493a2da7b65c396b13681841fdd976460fbd703",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/lyra.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "lyra.mintpth",
+   "size": 57545972,
+   "sha256": "68a2b17a54495dd26d2cde579fe9ddd501bbc83117564090319c9b5f2cbd1a66",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/lyra.mintpth"
+  }
  },
  {
   "id": "vesper",
@@ -1835,9 +2032,16 @@
   "series": "Myntheon 系列",
   "tier": "pro",
   "file": "vesper.mintpth",
-  "size": 57545973,
-  "sha256": "f1bbe42a8b911f148ff6ca307ef56d1671a72032d41bce7bdc5dd0f7d87bbadf",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/vesper.mintpth"
+  "size": 72328436,
+  "sha256": "954ab0b1734752f836ddd81422d4a6a559c36e1b4153dea0f51511791e6d9e8b",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/vesper.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "vesper.mintpth",
+   "size": 57545973,
+   "sha256": "f1bbe42a8b911f148ff6ca307ef56d1671a72032d41bce7bdc5dd0f7d87bbadf",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/vesper.mintpth"
+  }
  },
  {
   "id": "nocturne",
@@ -1845,9 +2049,16 @@
   "series": "Myntheon 系列",
   "tier": "pro",
   "file": "nocturne.mintpth",
-  "size": 55224036,
-  "sha256": "2150ec319fe4cef833b5c76e26c371411c07cde84b1496fd616067f42ebf8641",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/nocturne.mintpth"
+  "size": 70006499,
+  "sha256": "dfaa0be0a0ceadda5f8a92d75c6ac36f4fd671fabfc51ef9c76a87425a202da5",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/nocturne.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "nocturne.mintpth",
+   "size": 55224036,
+   "sha256": "2150ec319fe4cef833b5c76e26c371411c07cde84b1496fd616067f42ebf8641",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/nocturne.mintpth"
+  }
  },
  {
   "id": "muse",
@@ -1855,9 +2066,16 @@
   "series": "Myntheon 系列",
   "tier": "pro",
   "file": "muse.mintpth",
-  "size": 57580600,
-  "sha256": "ae5f2a520b2ca737d5c8ba289259e1fb386350e95290fe3f38ef32f70fe4fb72",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/muse.mintpth"
+  "size": 72363063,
+  "sha256": "da08e4b4540028f2593757253b00b3c61e46352a6545acd144a9d61b7ad97386",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/muse.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "muse.mintpth",
+   "size": 57580600,
+   "sha256": "ae5f2a520b2ca737d5c8ba289259e1fb386350e95290fe3f38ef32f70fe4fb72",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/muse.mintpth"
+  }
  },
  {
   "id": "luna",
@@ -1865,9 +2083,16 @@
   "series": "Myntheon 系列",
   "tier": "pro",
   "file": "luna.mintpth",
-  "size": 57584804,
-  "sha256": "ac68a9f8186187b8f3e77039a6fd21c4c2faaebcc5b397669c2ef49911ba83e4",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/luna.mintpth"
+  "size": 72367267,
+  "sha256": "23dfe3bf388438e6624d71a6328af14e7687aafe00e7ead449f36a59299ab075",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/luna.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "luna.mintpth",
+   "size": 57584804,
+   "sha256": "ac68a9f8186187b8f3e77039a6fd21c4c2faaebcc5b397669c2ef49911ba83e4",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/luna.mintpth"
+  }
  },
  {
   "id": "reverie",
@@ -1875,9 +2100,16 @@
   "series": "Myntheon 系列",
   "tier": "pro",
   "file": "reverie.mintpth",
-  "size": 57580606,
-  "sha256": "246f66db20381f87259deeb57d06c6444a51272e0d41b0d3d0668c5ee0cc229a",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/reverie.mintpth"
+  "size": 72363069,
+  "sha256": "368fe2131e7cd9a42d0bfe05a25bf9a8c4b1072e20ac98f12d55e7c0a40d9128",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/reverie.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "reverie.mintpth",
+   "size": 57580606,
+   "sha256": "246f66db20381f87259deeb57d06c6444a51272e0d41b0d3d0668c5ee0cc229a",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/reverie.mintpth"
+  }
  },
  {
   "id": "celeste",
@@ -1885,9 +2117,16 @@
   "series": "Myntheon 系列",
   "tier": "pro",
   "file": "celeste.mintpth",
-  "size": 57582446,
-  "sha256": "2da25af06bd0dcf5f64f0ac4535937c5b38955efa6503a81816a6600ada50cb0",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/celeste.mintpth"
+  "size": 72364909,
+  "sha256": "34245d04826374f493aee56d977582693344597ba614ac830ab6971815dfe99a",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/celeste.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "celeste.mintpth",
+   "size": 57582446,
+   "sha256": "2da25af06bd0dcf5f64f0ac4535937c5b38955efa6503a81816a6600ada50cb0",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/celeste.mintpth"
+  }
  },
  {
   "id": "serenade",
@@ -1895,9 +2134,16 @@
   "series": "Myntheon 系列",
   "tier": "pro",
   "file": "serenade.mintpth",
-  "size": 57551791,
-  "sha256": "f812cffd1b1cabc7e902389f87f585ee9287ad02100c4723ef1f31f8e7a23f4f",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/serenade.mintpth"
+  "size": 72334254,
+  "sha256": "54bef32cd81814e4840e473c6961cc1eb7980c2f5cce9d70f07bae158ccabddb",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/serenade.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "serenade.mintpth",
+   "size": 57551791,
+   "sha256": "f812cffd1b1cabc7e902389f87f585ee9287ad02100c4723ef1f31f8e7a23f4f",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/serenade.mintpth"
+  }
  },
  {
   "id": "siren",
@@ -1905,9 +2151,16 @@
   "series": "Myntheon 系列",
   "tier": "pro",
   "file": "siren.mintpth",
-  "size": 57579222,
-  "sha256": "04759ef2b9b6352c961046e617419e6769c46d7aa8bee06033fb973533001a1d",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/siren.mintpth"
+  "size": 72361685,
+  "sha256": "4853836e27152548fbaae9bbc38ee2094f2b91484e677f85f97fc2c79efd84e3",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/siren.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "siren.mintpth",
+   "size": 57579222,
+   "sha256": "04759ef2b9b6352c961046e617419e6769c46d7aa8bee06033fb973533001a1d",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/siren.mintpth"
+  }
  },
  {
   "id": "sonata",
@@ -1915,9 +2168,16 @@
   "series": "Myntheon 系列",
   "tier": "pro",
   "file": "sonata.mintpth",
-  "size": 55216594,
-  "sha256": "960a9062fee593dc40ccc244cc3e282bf68af320d90fd871796fc283427eaf57",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/sonata.mintpth"
+  "size": 69999057,
+  "sha256": "9614c60105582f825d0e3f6a57392e173a5fc1566a929f8ceec67873c4778751",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/sonata.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "sonata.mintpth",
+   "size": 55216594,
+   "sha256": "960a9062fee593dc40ccc244cc3e282bf68af320d90fd871796fc283427eaf57",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/sonata.mintpth"
+  }
  },
  {
   "id": "eos",
@@ -1925,9 +2185,16 @@
   "series": "Myntheon 系列",
   "tier": "pro",
   "file": "eos.mintpth",
-  "size": 57546418,
-  "sha256": "92f586c59ccc33529c76b21daaebf43de5970c94299924bab37d2d0f508ad23d",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/eos.mintpth"
+  "size": 72328881,
+  "sha256": "7bbfcfd399756f58d34149fdd2f52360e284b6de7e3c51d3ab529eba34c3062a",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/eos.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "eos.mintpth",
+   "size": 57546418,
+   "sha256": "92f586c59ccc33529c76b21daaebf43de5970c94299924bab37d2d0f508ad23d",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/eos.mintpth"
+  }
  },
  {
   "id": "myntheon-thalia",
@@ -1935,9 +2202,16 @@
   "series": "Myntheon 系列",
   "tier": "pro",
   "file": "myntheon-thalia.mintpth",
-  "size": 55218560,
-  "sha256": "d36e454e7c4d3eedb1e0765cc24423ad1156adbc93ccc362d0cfc8a33612568b",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/myntheon-thalia.mintpth"
+  "size": 70001023,
+  "sha256": "9e3ce2d92e2b8f558a5ebbccac8626d7d437be64e9091056b82f58481004af74",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/myntheon-thalia.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "myntheon-thalia.mintpth",
+   "size": 55218560,
+   "sha256": "d36e454e7c4d3eedb1e0765cc24423ad1156adbc93ccc362d0cfc8a33612568b",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/myntheon-thalia.mintpth"
+  }
  },
  {
   "id": "myntheon-selene",
@@ -1945,9 +2219,16 @@
   "series": "Myntheon 系列",
   "tier": "pro",
   "file": "myntheon-selene.mintpth",
-  "size": 57546437,
-  "sha256": "ca2d46256bf6ea246f43130cbc6fb456e841f8b9370d0c1bd919986fb1ce0880",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/myntheon-selene.mintpth"
+  "size": 72328900,
+  "sha256": "9490bdbb03ff06d8bf59a47f2611b89122f21d9e807e969950ab437b4548be1c",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/myntheon-selene.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "myntheon-selene.mintpth",
+   "size": 57546437,
+   "sha256": "ca2d46256bf6ea246f43130cbc6fb456e841f8b9370d0c1bd919986fb1ce0880",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/myntheon-selene.mintpth"
+  }
  },
  {
   "id": "myntheon-aurora",
@@ -1955,9 +2236,16 @@
   "series": "Myntheon 系列",
   "tier": "pro",
   "file": "myntheon-aurora.mintpth",
-  "size": 57576944,
-  "sha256": "1a2f87524003f8a2559c672d60c38fbabd1be3203b84a8366ccef07d29dc79e6",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/myntheon-aurora.mintpth"
+  "size": 72359407,
+  "sha256": "51743501d9c3da5a68010a33c5d30e8eb9f332a53f905bb7f0591ec12351ab5b",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/myntheon-aurora.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "myntheon-aurora.mintpth",
+   "size": 57576944,
+   "sha256": "1a2f87524003f8a2559c672d60c38fbabd1be3203b84a8366ccef07d29dc79e6",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/myntheon-aurora.mintpth"
+  }
  },
  {
   "id": "myntheon-yaya",
@@ -1965,9 +2253,148 @@
   "series": "Myntheon 系列",
   "tier": "pro",
   "file": "myntheon-yaya.mintpth",
-  "size": 57582293,
-  "sha256": "cae53122e315163356ffda6ed04a82f065d3a4679b4c0ad9ae7a01fc9fea6d34",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/myntheon-yaya.mintpth"
+  "size": 72364756,
+  "sha256": "7727dca4ea94ca38d2c92c53fcbe2a1b02f30df98dc543aac5eab36a68deb9c2",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/myntheon-yaya.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "myntheon-yaya.mintpth",
+   "size": 57582293,
+   "sha256": "cae53122e315163356ffda6ed04a82f065d3a4679b4c0ad9ae7a01fc9fea6d34",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon/myntheon-yaya.mintpth"
+  }
+ },
+ {
+  "id": "myntheon-clytie",
+  "name": "Clytie",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "myntheon-clytie.mintpth",
+  "size": 69802897,
+  "sha256": "52e871ec6565030524b903d6f0869896f2d7126a20fc945a053f79841d50e5f9",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/myntheon-clytie.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "myntheon-hera",
+  "name": "Hera",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "myntheon-hera.mintpth",
+  "size": 72327854,
+  "sha256": "dd9cebbb7961855aa76685aa9239db8b1bbc3006dc8a01ed75a874bebed423af",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/myntheon-hera.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "myntheon-clio",
+  "name": "Clio",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "myntheon-clio.mintpth",
+  "size": 70010632,
+  "sha256": "dc1b92cf867c48b7d4ada40d30d5deabd0a01500883d9d42d67ef1bbe87c4eab",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/myntheon-clio.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "myntheon-melia",
+  "name": "Melia",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "myntheon-melia.mintpth",
+  "size": 69992786,
+  "sha256": "33ba41cccda20d88998467c71e643e278ac54b1f24ac13c30f6951b747793780",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/myntheon-melia.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "myntheon-ondine",
+  "name": "Ondine",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "myntheon-ondine.mintpth",
+  "size": 69999505,
+  "sha256": "16ef0d80263a07060525c1917cca9d8fe81ee1b3f20d3f3f44a7af4df9b6a815",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/myntheon-ondine.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "myntheon-cadenza",
+  "name": "Cadenza",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "myntheon-cadenza.mintpth",
+  "size": 70010641,
+  "sha256": "8b50b6dbd9339e94d943e0c731d55f3d36ae8a9fb86645cb46a9097ffff7bac3",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/myntheon-cadenza.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "myntheon-dolce",
+  "name": "Dolce",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "myntheon-dolce.mintpth",
+  "size": 69969148,
+  "sha256": "f86bb469b5d871f0fcda448b96d485db0c85ae975a04d30e52fb7605a33354ec",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/myntheon-dolce.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "myntheon-nymphea",
+  "name": "Nymphea",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "myntheon-nymphea.mintpth",
+  "size": 69969613,
+  "sha256": "5bbfb0526195e33def4a02c6e366b6d09c7e314f81797ba6ddc6fecea2ff76e3",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/myntheon-nymphea.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "myntheon-flora",
+  "name": "Flora",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "myntheon-flora.mintpth",
+  "size": 69999502,
+  "sha256": "1e43a1be891e444fecae90b4b39311d19304a50e147614baa0b1f76752713780",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/myntheon-flora.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "myntheon-violetta",
+  "name": "Violetta",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "myntheon-violetta.mintpth",
+  "size": 69999511,
+  "sha256": "06949f81e050126d31e729d32b987cbf9f90e831a9c713a2839aaefe9a3f25b8",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/myntheon-violetta.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "myntheon-ophelia",
+  "name": "Ophelia",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "myntheon-ophelia.mintpth",
+  "size": 69999508,
+  "sha256": "940a8dbd62ebb6177dd4019459a68b7529032bf14ce5768b60dc85e3bfee5787",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/myntheon-ophelia.mintpth",
+  "min_version": "10.1.0"
+ },
+ {
+  "id": "myntheon-arietta",
+  "name": "Arietta",
+  "series": "Myntheon 系列",
+  "tier": "pro",
+  "file": "myntheon-arietta.mintpth",
+  "size": 69999508,
+  "sha256": "d7d52022c248a61792819daca86788f5632ee48035d3e8e8e4247693ba274089",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-myntheon-v2/myntheon-arietta.mintpth",
+  "min_version": "10.1.0"
  },
  {
   "id": "abbott-qiqi",
@@ -1975,9 +2402,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-qiqi.mintpth",
-  "size": 55216596,
-  "sha256": "2a6d51b2e4e7fbae6d9a0ec3c663facc1526d4edc4e6e3cf9e702c6078d5e3c4",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-qiqi.mintpth"
+  "size": 69999059,
+  "sha256": "a40ee8ecc97e0137909eb9ab9e17aac2b5cdf63121a3ec36e0fd382fe1af4147",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-qiqi.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-qiqi.mintpth",
+   "size": 55216596,
+   "sha256": "2a6d51b2e4e7fbae6d9a0ec3c663facc1526d4edc4e6e3cf9e702c6078d5e3c4",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-qiqi.mintpth"
+  }
  },
  {
   "id": "abbott-momo",
@@ -1985,9 +2419,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-momo.mintpth",
-  "size": 55187135,
-  "sha256": "7f76b2dba6cde2b02ea5f3bf51236013ce90f0cb790d4062273a221f60e55698",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-momo.mintpth"
+  "size": 69969598,
+  "sha256": "23cb1e9e10c43a8264c39451dba85e661df1c8f654d9bde79c5ed0f94ce125e9",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-momo.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-momo.mintpth",
+   "size": 55187135,
+   "sha256": "7f76b2dba6cde2b02ea5f3bf51236013ce90f0cb790d4062273a221f60e55698",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-momo.mintpth"
+  }
  },
  {
   "id": "abbott-chuchu",
@@ -1995,9 +2436,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-chuchu.mintpth",
-  "size": 55186688,
-  "sha256": "72e91e13bb776133a78c462a945b3ce153735fd207b6e5e4ab237f27e0909555",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-chuchu.mintpth"
+  "size": 69969151,
+  "sha256": "aa6dc42316509d448f92e5d3390e2f42a53097364a7f313dd3a21af126284747",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-chuchu.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-chuchu.mintpth",
+   "size": 55186688,
+   "sha256": "72e91e13bb776133a78c462a945b3ce153735fd207b6e5e4ab237f27e0909555",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-chuchu.mintpth"
+  }
  },
  {
   "id": "abbott-diandian",
@@ -2005,9 +2453,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-diandian.mintpth",
-  "size": 55218560,
-  "sha256": "f6f1a7c9a8f4ef83d04112317170743bd21ab646b56f613dd7292e880cffb08d",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-diandian.mintpth"
+  "size": 70001023,
+  "sha256": "60071e0f724b5da3fac991686175fbeda7e354bc115cb8b877304869798e971e",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-diandian.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-diandian.mintpth",
+   "size": 55218560,
+   "sha256": "f6f1a7c9a8f4ef83d04112317170743bd21ab646b56f613dd7292e880cffb08d",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-diandian.mintpth"
+  }
  },
  {
   "id": "abbott-keke",
@@ -2015,9 +2470,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-keke.mintpth",
-  "size": 55219468,
-  "sha256": "4e42075ef505a7bcf04a3599b2763c4ec3f4b57b3a1508805fc02e0c276dfafc",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-keke.mintpth"
+  "size": 70001931,
+  "sha256": "ea084ee043373f1bfebdd670bbd87a23fa379b6560b4646df72be6b2de890115",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-keke.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-keke.mintpth",
+   "size": 55219468,
+   "sha256": "4e42075ef505a7bcf04a3599b2763c4ec3f4b57b3a1508805fc02e0c276dfafc",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-keke.mintpth"
+  }
  },
  {
   "id": "abbott-linlin",
@@ -2025,9 +2487,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-linlin.mintpth",
-  "size": 55186093,
-  "sha256": "564c9b3969f5f37325fcd790d587373867a19091902f056cb6ac695b36f24ba0",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-linlin.mintpth"
+  "size": 69968556,
+  "sha256": "b2a928b261bf7291235e378fdcd39efbc64f187b9dbd019fbb83e557dc9530bd",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-linlin.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-linlin.mintpth",
+   "size": 55186093,
+   "sha256": "564c9b3969f5f37325fcd790d587373867a19091902f056cb6ac695b36f24ba0",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-linlin.mintpth"
+  }
  },
  {
   "id": "abbott-ranran",
@@ -2035,9 +2504,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-ranran.mintpth",
-  "size": 55186089,
-  "sha256": "a8992251125127a37bb376f2c4b714e855a756dd9331ed0c0c00eed4dc54cc71",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-ranran.mintpth"
+  "size": 69968552,
+  "sha256": "4b44b08230cf52614ed54f75b7f8c225500e46c0fd3dbaf5f6e8aa06bb242b3d",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-ranran.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-ranran.mintpth",
+   "size": 55186089,
+   "sha256": "a8992251125127a37bb376f2c4b714e855a756dd9331ed0c0c00eed4dc54cc71",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-ranran.mintpth"
+  }
  },
  {
   "id": "abbott-nuannuan",
@@ -2045,9 +2521,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-nuannuan.mintpth",
-  "size": 55223002,
-  "sha256": "bbc72179e3346ad4e19fa852dc63e4a5ac2a9a32453cb2d19da3be48e9ed7cb1",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-nuannuan.mintpth"
+  "size": 70005465,
+  "sha256": "a0e33e461b913caac13a5f616105aa13061b583171bb2a04888a10edecfc0e1b",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-nuannuan.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-nuannuan.mintpth",
+   "size": 55223002,
+   "sha256": "bbc72179e3346ad4e19fa852dc63e4a5ac2a9a32453cb2d19da3be48e9ed7cb1",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-nuannuan.mintpth"
+  }
  },
  {
   "id": "keruan-guaiguai",
@@ -2055,9 +2538,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "keruan-guaiguai.mintpth",
-  "size": 55225414,
-  "sha256": "bfe6d301b836d79b0acffbce367204c42fce09023fcaf9e1cee1ab05240e5bf4",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/keruan-guaiguai.mintpth"
+  "size": 70007877,
+  "sha256": "a22a952e1efeb83ec979086729884b01108b5d3ccd306990ffeb94c928ef5d1a",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/keruan-guaiguai.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "keruan-guaiguai.mintpth",
+   "size": 55225414,
+   "sha256": "bfe6d301b836d79b0acffbce367204c42fce09023fcaf9e1cee1ab05240e5bf4",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/keruan-guaiguai.mintpth"
+  }
  },
  {
   "id": "keruan-liehuo",
@@ -2065,9 +2555,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "keruan-liehuo.mintpth",
-  "size": 55186677,
-  "sha256": "3e03efa01d056c27797c87c63edde113851ab746c4cf35e87e585153d229eea6",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/keruan-liehuo.mintpth"
+  "size": 69969140,
+  "sha256": "e5eca6ecfb606e76509df6b72c69775f783017a139d9c89a98108a7f29614e80",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/keruan-liehuo.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "keruan-liehuo.mintpth",
+   "size": 55186677,
+   "sha256": "3e03efa01d056c27797c87c63edde113851ab746c4cf35e87e585153d229eea6",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/keruan-liehuo.mintpth"
+  }
  },
  {
   "id": "keruan-huitian",
@@ -2075,9 +2572,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "keruan-huitian.mintpth",
-  "size": 55186674,
-  "sha256": "731b7911fe89d5f40ac1ea7e1a68910b5b62729c536735c8e3accf645890e39b",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/keruan-huitian.mintpth"
+  "size": 69969137,
+  "sha256": "3aed311bb933da67227aeec44a72013c512c849303d391afd596876e6a2bde69",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/keruan-huitian.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "keruan-huitian.mintpth",
+   "size": 55186674,
+   "sha256": "731b7911fe89d5f40ac1ea7e1a68910b5b62729c536735c8e3accf645890e39b",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/keruan-huitian.mintpth"
+  }
  },
  {
   "id": "keruan-suqiong",
@@ -2085,9 +2589,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "keruan-suqiong.mintpth",
-  "size": 55210381,
-  "sha256": "b2078685c5ab258471b3498c77fb83b993ddd55ede7ac548f69dd5858d9dbcb2",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/keruan-suqiong.mintpth"
+  "size": 69992844,
+  "sha256": "ea29ab46e808acf758712ebd34ef49a8991525917ce3f56b04cef04d2525fbaf",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/keruan-suqiong.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "keruan-suqiong.mintpth",
+   "size": 55210381,
+   "sha256": "b2078685c5ab258471b3498c77fb83b993ddd55ede7ac548f69dd5858d9dbcb2",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/keruan-suqiong.mintpth"
+  }
  },
  {
   "id": "keruan-yatu",
@@ -2095,9 +2606,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "keruan-yatu.mintpth",
-  "size": 55186673,
-  "sha256": "bc9b59be6ab43d2e162d3eb5314eca1a51da01a6a4c32bfbc4739a2d05c506a5",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/keruan-yatu.mintpth"
+  "size": 69969136,
+  "sha256": "27377f1b215978e18382083299ae1de13bbbd1d3d62c38bda4893972e98ea4e6",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/keruan-yatu.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "keruan-yatu.mintpth",
+   "size": 55186673,
+   "sha256": "bc9b59be6ab43d2e162d3eb5314eca1a51da01a6a4c32bfbc4739a2d05c506a5",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/keruan-yatu.mintpth"
+  }
  },
  {
   "id": "keruan-yiyi",
@@ -2105,9 +2623,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "keruan-yiyi.mintpth",
-  "size": 54990524,
-  "sha256": "976b251de4cb3f84f78bfaeb798bfd4464ed65f4fe9ea7276c8adbe4a3245648",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/keruan-yiyi.mintpth"
+  "size": 69772987,
+  "sha256": "852c4e85ed8c0c1842138f4205320acec108b76635c91d75f7d81274d1492906",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/keruan-yiyi.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "keruan-yiyi.mintpth",
+   "size": 54990524,
+   "sha256": "976b251de4cb3f84f78bfaeb798bfd4464ed65f4fe9ea7276c8adbe4a3245648",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/keruan-yiyi.mintpth"
+  }
  },
  {
   "id": "abbott-77",
@@ -2115,9 +2640,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-77.mintpth",
-  "size": 55216594,
-  "sha256": "07c78e4bd8036ab9cc29fdaf8155905fc190f401563995a22f20ffb7c478a906",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-77.mintpth"
+  "size": 69999057,
+  "sha256": "50545f1dad12d487e6ddfe22748021ef4ef74d4fffa7c27a81f11d4801295ee8",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-77.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-77.mintpth",
+   "size": 55216594,
+   "sha256": "07c78e4bd8036ab9cc29fdaf8155905fc190f401563995a22f20ffb7c478a906",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-77.mintpth"
+  }
  },
  {
   "id": "abbott-rumeng",
@@ -2125,9 +2657,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-rumeng.mintpth",
-  "size": 55210379,
-  "sha256": "62a5971a2b2d47810cd8e81191fc8ae257a7fa856968dff611eba51eb116546a",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-rumeng.mintpth"
+  "size": 69992842,
+  "sha256": "bfb578b2b0fd113b5f14e3f6deed5632803a3dc2b485c4043198a74953171038",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-rumeng.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-rumeng.mintpth",
+   "size": 55210379,
+   "sha256": "62a5971a2b2d47810cd8e81191fc8ae257a7fa856968dff611eba51eb116546a",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-rumeng.mintpth"
+  }
  },
  {
   "id": "abbott-yuanyuan",
@@ -2135,9 +2674,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-yuanyuan.mintpth",
-  "size": 55187138,
-  "sha256": "898fa96422af92cd0538572bd913a7a9a53354e10024f703892e1712ae6a3d52",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-yuanyuan.mintpth"
+  "size": 69969601,
+  "sha256": "fd09fc4b917ac88714108570986258743e431f18c13a428bad741bf18ddf3bd0",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-yuanyuan.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-yuanyuan.mintpth",
+   "size": 55187138,
+   "sha256": "898fa96422af92cd0538572bd913a7a9a53354e10024f703892e1712ae6a3d52",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-yuanyuan.mintpth"
+  }
  },
  {
   "id": "abbott-ningning",
@@ -2145,9 +2691,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-ningning.mintpth",
-  "size": 55219930,
-  "sha256": "bba245b351e297fc899271a9529568c49eaeac5871c2fe93152fdb2d8667cd4c",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-ningning.mintpth"
+  "size": 70002393,
+  "sha256": "d872a702a9bd8187ad252740063e8edf367ecdff640a0ffcf20c0617ca0558b7",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-ningning.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-ningning.mintpth",
+   "size": 55219930,
+   "sha256": "bba245b351e297fc899271a9529568c49eaeac5871c2fe93152fdb2d8667cd4c",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-ningning.mintpth"
+  }
  },
  {
   "id": "abbott-hanmei",
@@ -2155,9 +2708,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-hanmei.mintpth",
-  "size": 55218551,
-  "sha256": "261bab23b446e1db3b5658cd8151bd0e24ca29038fb744e4b34ea52d785eec82",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-hanmei.mintpth"
+  "size": 70001014,
+  "sha256": "7b2bf36c136c16ff64f81a60e1c594c3b9171e3f67b7d1be544e91c15dbf787e",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-hanmei.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-hanmei.mintpth",
+   "size": 55218551,
+   "sha256": "261bab23b446e1db3b5658cd8151bd0e24ca29038fb744e4b34ea52d785eec82",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-hanmei.mintpth"
+  }
  },
  {
   "id": "abbott-xiaoxingyun",
@@ -2165,9 +2725,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-xiaoxingyun.mintpth",
-  "size": 55187147,
-  "sha256": "f8b5d5b48f31ad886c5033f1648d77ae0aa8b5f4a1a20ade04bd894b1055db1f",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-xiaoxingyun.mintpth"
+  "size": 69969610,
+  "sha256": "cac031575c74ecea9fda73e850c2d69c72ef02bb83c39a98e34d180ea3c2b708",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-xiaoxingyun.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-xiaoxingyun.mintpth",
+   "size": 55187147,
+   "sha256": "f8b5d5b48f31ad886c5033f1648d77ae0aa8b5f4a1a20ade04bd894b1055db1f",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-xiaoxingyun.mintpth"
+  }
  },
  {
   "id": "abbott-xiaocai",
@@ -2175,9 +2742,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-xiaocai.mintpth",
-  "size": 55186091,
-  "sha256": "16008727f6fa3eac215f81afdec05b2232e6d4c8f1fedeeeb781a7520f1ccee6",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-xiaocai.mintpth"
+  "size": 69968554,
+  "sha256": "a100d8a27453d2d0d6bc42e445a972046a6da589a24ab94acfb9a58044da68ed",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-xiaocai.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-xiaocai.mintpth",
+   "size": 55186091,
+   "sha256": "16008727f6fa3eac215f81afdec05b2232e6d4c8f1fedeeeb781a7520f1ccee6",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-xiaocai.mintpth"
+  }
  },
  {
   "id": "abbott-butian",
@@ -2185,9 +2759,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-butian.mintpth",
-  "size": 55210315,
-  "sha256": "261aeb810266e72e850a21cbc63458612b83c25bc9bd1c773c3e65324398203a",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-butian.mintpth"
+  "size": 69992778,
+  "sha256": "00b8ea2d7b13c27ba05d6539b3a9089b1eff6c755926a655704d5e2e388be5d9",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-butian.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-butian.mintpth",
+   "size": 55210315,
+   "sha256": "261aeb810266e72e850a21cbc63458612b83c25bc9bd1c773c3e65324398203a",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-butian.mintpth"
+  }
  },
  {
   "id": "abbott-yiyu",
@@ -2195,9 +2776,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-yiyu.mintpth",
-  "size": 55218090,
-  "sha256": "5d77db84c45c249058fd43d3aad6e2ea5f90af4dfb2c067e4d55984f84fd95ff",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-yiyu.mintpth"
+  "size": 70000553,
+  "sha256": "a2e960a57dd9098696c16ceb394316f3696a1cfa8a3b2c81f769b694c3817430",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-yiyu.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-yiyu.mintpth",
+   "size": 55218090,
+   "sha256": "5d77db84c45c249058fd43d3aad6e2ea5f90af4dfb2c067e4d55984f84fd95ff",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-yiyu.mintpth"
+  }
  },
  {
   "id": "abbott-wenwen",
@@ -2205,9 +2793,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-wenwen.mintpth",
-  "size": 55028892,
-  "sha256": "2aac547bfde0714303e0c2f3adb2cde62c4dff0a51e35fc79592446ec694bae5",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-wenwen.mintpth"
+  "size": 69811355,
+  "sha256": "0869b0fab37277e589e5da18b34ad5ea587002d1f6f6b01aac44b93e03f06688",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-wenwen.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-wenwen.mintpth",
+   "size": 55028892,
+   "sha256": "2aac547bfde0714303e0c2f3adb2cde62c4dff0a51e35fc79592446ec694bae5",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-wenwen.mintpth"
+  }
  },
  {
   "id": "abbott-luoluo",
@@ -2215,9 +2810,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-luoluo.mintpth",
-  "size": 55210315,
-  "sha256": "188ff0263532568b8b6f0754c76fe06b23cb11b2c47a6c99f6e45592ea92b8f4",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-luoluo.mintpth"
+  "size": 69992778,
+  "sha256": "d616ed67818e5ec44e23eb3ef7db78b5e63e2c796cccd9f8485198df253be3b3",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-luoluo.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-luoluo.mintpth",
+   "size": 55210315,
+   "sha256": "188ff0263532568b8b6f0754c76fe06b23cb11b2c47a6c99f6e45592ea92b8f4",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-luoluo.mintpth"
+  }
  },
  {
   "id": "abbott-huihui",
@@ -2225,9 +2827,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-huihui.mintpth",
-  "size": 55224951,
-  "sha256": "e4de4ae7baa197a799cab0859f99e937c5a111fdb25d1aea27a4c4a147f6e292",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-huihui.mintpth"
+  "size": 70007414,
+  "sha256": "538e19b5c9c27c18ee63fc21ef18f51ada05295aecb45f9f4541baeb193be773",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-huihui.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-huihui.mintpth",
+   "size": 55224951,
+   "sha256": "e4de4ae7baa197a799cab0859f99e937c5a111fdb25d1aea27a4c4a147f6e292",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-huihui.mintpth"
+  }
  },
  {
   "id": "abbott-yanhua",
@@ -2235,9 +2844,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-yanhua.mintpth",
-  "size": 55210379,
-  "sha256": "720ba44f0c6dfb0c151086be7dd00447158dafe4dcf9747507aac73b92a71066",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-yanhua.mintpth"
+  "size": 69992842,
+  "sha256": "bf7dc16d113e5757265af1285878dac11db809122f7c0b666dee1bd27eb14dd5",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-yanhua.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-yanhua.mintpth",
+   "size": 55210379,
+   "sha256": "720ba44f0c6dfb0c151086be7dd00447158dafe4dcf9747507aac73b92a71066",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-yanhua.mintpth"
+  }
  },
  {
   "id": "abbott-hupo",
@@ -2245,9 +2861,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-hupo.mintpth",
-  "size": 55186675,
-  "sha256": "1abb66a2bd8cd049a8f24da3298fb8efe308992e8d5737d9732782479471044f",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-hupo.mintpth"
+  "size": 69969138,
+  "sha256": "3aeff088e8b7a017393f81274985ce6917c0f8d5f6cd2b6825e832b1eb6a500c",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-hupo.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-hupo.mintpth",
+   "size": 55186675,
+   "sha256": "1abb66a2bd8cd049a8f24da3298fb8efe308992e8d5737d9732782479471044f",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-hupo.mintpth"
+  }
  },
  {
   "id": "abbott-hehe",
@@ -2255,9 +2878,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-hehe.mintpth",
-  "size": 55218549,
-  "sha256": "10675ba44b850192fde2d4a593fdd86516e0cb5a8dfa92874b541fa70259985b",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-hehe.mintpth"
+  "size": 70001012,
+  "sha256": "6a33d01f213f153ac3536feb3c2c4256ade834d36e922dfbcc1fb409fb6dcce5",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-hehe.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-hehe.mintpth",
+   "size": 55218549,
+   "sha256": "10675ba44b850192fde2d4a593fdd86516e0cb5a8dfa92874b541fa70259985b",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-hehe.mintpth"
+  }
  },
  {
   "id": "abbott-lili",
@@ -2265,9 +2895,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-lili.mintpth",
-  "size": 55219926,
-  "sha256": "8e6604342dc7a038a68830ff2390f336f257fb314e18d30d821c08c75d44af62",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-lili.mintpth"
+  "size": 70002389,
+  "sha256": "125605abae1aba55082ea8a43996630f7965caadff0fdb0d8889466d680bf03d",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-lili.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-lili.mintpth",
+   "size": 55219926,
+   "sha256": "8e6604342dc7a038a68830ff2390f336f257fb314e18d30d821c08c75d44af62",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-lili.mintpth"
+  }
  },
  {
   "id": "abbott-tangguo",
@@ -2275,9 +2912,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-tangguo.mintpth",
-  "size": 55221306,
-  "sha256": "8925eed885ed5dc28fa8952848b9d2c55f80e5fb7344e31314f108a3974fb629",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-tangguo.mintpth"
+  "size": 70003769,
+  "sha256": "94cc577b02940177edaa1d36cffafa3a7a255f38dea25aa22ec102949e662495",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-tangguo.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-tangguo.mintpth",
+   "size": 55221306,
+   "sha256": "8925eed885ed5dc28fa8952848b9d2c55f80e5fb7344e31314f108a3974fb629",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-tangguo.mintpth"
+  }
  },
  {
   "id": "abbott-caomei",
@@ -2285,9 +2929,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-caomei.mintpth",
-  "size": 55216715,
-  "sha256": "c7ed83a92777a7e6bb9e21dcaa2e85a99e17a8bbcaf1d92a058004b5f8b369ea",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-caomei.mintpth"
+  "size": 69999178,
+  "sha256": "95051ff7b57f0310b69f4b0b534e27f89e9bd6287bfb361724dc639edb720eab",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-caomei.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-caomei.mintpth",
+   "size": 55216715,
+   "sha256": "c7ed83a92777a7e6bb9e21dcaa2e85a99e17a8bbcaf1d92a058004b5f8b369ea",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-caomei.mintpth"
+  }
  },
  {
   "id": "abbott-ruanlei",
@@ -2295,9 +2946,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-ruanlei.mintpth",
-  "size": 55210380,
-  "sha256": "9fdbc2d96b1b85e1fc3115f3405c1340c5bbaac9c415e9d513fe74e3858a499e",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-ruanlei.mintpth"
+  "size": 69992843,
+  "sha256": "a677eec0e08ad1a906491f9d341d6a844e1d3b7d01ccd929d2fcb13a5b597869",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-ruanlei.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-ruanlei.mintpth",
+   "size": 55210380,
+   "sha256": "9fdbc2d96b1b85e1fc3115f3405c1340c5bbaac9c415e9d513fe74e3858a499e",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-ruanlei.mintpth"
+  }
  },
  {
   "id": "abbott-huiji",
@@ -2305,9 +2963,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-huiji.mintpth",
-  "size": 55217632,
-  "sha256": "2dac8f5909f212528c98ffa1f80c25e8b7d9ea69ff42fd2f24c63a3d0f6b1e1c",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-huiji.mintpth"
+  "size": 70000095,
+  "sha256": "6f1afa75f543086547a714bd7fec15d978ba0442736a8d5058a3f4a1835d3570",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-huiji.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-huiji.mintpth",
+   "size": 55217632,
+   "sha256": "2dac8f5909f212528c98ffa1f80c25e8b7d9ea69ff42fd2f24c63a3d0f6b1e1c",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-huiji.mintpth"
+  }
  },
  {
   "id": "abbott-adiao",
@@ -2315,9 +2980,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-adiao.mintpth",
-  "size": 55224950,
-  "sha256": "0820cf33617347069f70070cdb86d5e4d88d8c5f18076298842bdc2d7f9ea7b2",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-adiao.mintpth"
+  "size": 70007413,
+  "sha256": "c4733d1f1fb22842a92e2918eeee4498f7506032f2729a49627f8fe5adbf82e7",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-adiao.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-adiao.mintpth",
+   "size": 55224950,
+   "sha256": "0820cf33617347069f70070cdb86d5e4d88d8c5f18076298842bdc2d7f9ea7b2",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-adiao.mintpth"
+  }
  },
  {
   "id": "abbott-amiao",
@@ -2325,9 +2997,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-amiao.mintpth",
-  "size": 55222222,
-  "sha256": "a1c2ef103377dd9ccc1591351f374ff52608ad1fda524c1ff6e68266abeaf1b9",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-amiao.mintpth"
+  "size": 70004685,
+  "sha256": "53b4acc5f8a6e2a83ccb42c9f997733df8ba6efb155c6f375db49f29223b7125",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-amiao.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-amiao.mintpth",
+   "size": 55222222,
+   "sha256": "a1c2ef103377dd9ccc1591351f374ff52608ad1fda524c1ff6e68266abeaf1b9",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-amiao.mintpth"
+  }
  },
  {
   "id": "abbott-ajin",
@@ -2335,9 +3014,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-ajin.mintpth",
-  "size": 55187134,
-  "sha256": "9eebde3e092bbdc8ccbf8e82ceb51aad2d32f7cde7756637a4ee2dfbe329247d",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-ajin.mintpth"
+  "size": 69969597,
+  "sha256": "315b55a1da566cf5556010acb46bbab1119e74c4604d32b06adfcc352532e897",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-ajin.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-ajin.mintpth",
+   "size": 55187134,
+   "sha256": "9eebde3e092bbdc8ccbf8e82ceb51aad2d32f7cde7756637a4ee2dfbe329247d",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-ajin.mintpth"
+  }
  },
  {
   "id": "abbott-jingjing",
@@ -2345,9 +3031,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-jingjing.mintpth",
-  "size": 55210381,
-  "sha256": "9262c2fbfb476204e91d5bff6e6f79ce201c070125410a28055aeec413e849df",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-jingjing.mintpth"
+  "size": 69992844,
+  "sha256": "f6c49d14cc18884bdc54dc618b286f326fd27259e759830443b770d9de851209",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-jingjing.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-jingjing.mintpth",
+   "size": 55210381,
+   "sha256": "9262c2fbfb476204e91d5bff6e6f79ce201c070125410a28055aeec413e849df",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-jingjing.mintpth"
+  }
  },
  {
   "id": "abbott-jinling",
@@ -2355,9 +3048,16 @@
   "series": "abbott 风系列",
   "tier": "pro",
   "file": "abbott-jinling.mintpth",
-  "size": 57545846,
-  "sha256": "34d2f6f24ea3e1229220bdd63008b8d7fc434d3a173a35a58255d00564749be9",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-jinling.mintpth"
+  "size": 72328309,
+  "sha256": "c923d4bae427309ad12203bc74404f4b2c04e6515dcaa363fb60a952514f1e94",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott-v2/abbott-jinling.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "abbott-jinling.mintpth",
+   "size": 57545846,
+   "sha256": "34d2f6f24ea3e1229220bdd63008b8d7fc434d3a173a35a58255d00564749be9",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-abbott/abbott-jinling.mintpth"
+  }
  },
  {
   "id": "mengmei-xinyu",
@@ -2365,9 +3065,16 @@
   "series": "萌妹系列",
   "tier": "pro",
   "file": "mengmei-xinyu.mintpth",
-  "size": 110292244,
-  "sha256": "b3b4f48d307c70c1675cba95fdf1b8e50ee30aba7df6853b129c5597f51f1ad5",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-xinyu.mintpth"
+  "size": 139754772,
+  "sha256": "66d4b5b8d909309038858c7f89aaf6d69e8ab764cca9f049c36fdc884d5648b2",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei-v2/mengmei-xinyu.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "mengmei-xinyu.mintpth",
+   "size": 110292244,
+   "sha256": "b3b4f48d307c70c1675cba95fdf1b8e50ee30aba7df6853b129c5597f51f1ad5",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-xinyu.mintpth"
+  }
  },
  {
   "id": "mengmei-xuexin",
@@ -2375,9 +3082,16 @@
   "series": "萌妹系列",
   "tier": "pro",
   "file": "mengmei-xuexin.mintpth",
-  "size": 115010837,
-  "sha256": "699d75e0da709522c540be2427f519aabe3f7150e5bfee1fc1d2b797d1fabc38",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-xuexin.mintpth"
+  "size": 144473365,
+  "sha256": "9363134fe75547c47acad79e2db99d59a9290a8b099f1e3f86498730df81a596",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei-v2/mengmei-xuexin.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "mengmei-xuexin.mintpth",
+   "size": 115010837,
+   "sha256": "699d75e0da709522c540be2427f519aabe3f7150e5bfee1fc1d2b797d1fabc38",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-xuexin.mintpth"
+  }
  },
  {
   "id": "mengmei-yintao",
@@ -2385,9 +3099,16 @@
   "series": "萌妹系列",
   "tier": "pro",
   "file": "mengmei-yintao.mintpth",
-  "size": 110292245,
-  "sha256": "00d20190c760fddc23079e5c209f78fc0757a0942a299b6063f1fba9ae08edce",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-yintao.mintpth"
+  "size": 139754773,
+  "sha256": "fa86f0dc5031bdb256e939b81f82e57250515733f405cf28a7a44922f1f23b8a",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei-v2/mengmei-yintao.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "mengmei-yintao.mintpth",
+   "size": 110292245,
+   "sha256": "00d20190c760fddc23079e5c209f78fc0757a0942a299b6063f1fba9ae08edce",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-yintao.mintpth"
+  }
  },
  {
   "id": "mengmei-yueying",
@@ -2395,9 +3116,16 @@
   "series": "萌妹系列",
   "tier": "pro",
   "file": "mengmei-yueying.mintpth",
-  "size": 115010838,
-  "sha256": "45680a5c7e985a36738a6e2fc12ad4e8f9017b34abebb15398abfb9c0cc255c9",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-yueying.mintpth"
+  "size": 144473366,
+  "sha256": "9ef444dff199fc041e4de3cb598afa0c160fe9a0022d71fb0e3a5d133c4ad7ad",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei-v2/mengmei-yueying.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "mengmei-yueying.mintpth",
+   "size": 115010838,
+   "sha256": "45680a5c7e985a36738a6e2fc12ad4e8f9017b34abebb15398abfb9c0cc255c9",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-yueying.mintpth"
+  }
  },
  {
   "id": "mengmei-biubiu",
@@ -2405,9 +3133,16 @@
   "series": "萌妹系列",
   "tier": "pro",
   "file": "mengmei-biubiu.mintpth",
-  "size": 110292245,
-  "sha256": "f41657693412c64a59ebf482dc1498cbf2a9b8366c4bd782e09d219057b1e0a2",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-biubiu.mintpth"
+  "size": 139754773,
+  "sha256": "741338a3a1bf1605c241a444d174d6d3f1ff6fb4cbbf9d11af29bcc24453f43a",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei-v2/mengmei-biubiu.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "mengmei-biubiu.mintpth",
+   "size": 110292245,
+   "sha256": "f41657693412c64a59ebf482dc1498cbf2a9b8366c4bd782e09d219057b1e0a2",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-biubiu.mintpth"
+  }
  },
  {
   "id": "mengmei-abing",
@@ -2415,9 +3150,16 @@
   "series": "萌妹系列",
   "tier": "pro",
   "file": "mengmei-abing.mintpth",
-  "size": 110292244,
-  "sha256": "5b63a81fc6a57d21597cf7ed1415193184347a2849ab16cd78fd415df407757c",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-abing.mintpth"
+  "size": 139754772,
+  "sha256": "7dd8d004a12ff9cc47305442940c5ca7e1503bc460ad4b9e71d0f0acf0cc8cef",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei-v2/mengmei-abing.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "mengmei-abing.mintpth",
+   "size": 110292244,
+   "sha256": "5b63a81fc6a57d21597cf7ed1415193184347a2849ab16cd78fd415df407757c",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-abing.mintpth"
+  }
  },
  {
   "id": "mengmei-buchixiangcai",
@@ -2425,9 +3167,16 @@
   "series": "萌妹系列",
   "tier": "pro",
   "file": "mengmei-buchixiangcai.mintpth",
-  "size": 115010856,
-  "sha256": "ebc31259d080274d04a131bdb80e183ed362690845527202d45ebffcad574952",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-buchixiangcai.mintpth"
+  "size": 144473384,
+  "sha256": "cbd3a9b9d74242151a0df135e01c9cc5a7d89f6287dd3e7dbc9dae8315843dca",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei-v2/mengmei-buchixiangcai.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "mengmei-buchixiangcai.mintpth",
+   "size": 115010856,
+   "sha256": "ebc31259d080274d04a131bdb80e183ed362690845527202d45ebffcad574952",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-buchixiangcai.mintpth"
+  }
  },
  {
   "id": "mengmei-duoduo",
@@ -2435,9 +3184,16 @@
   "series": "萌妹系列",
   "tier": "pro",
   "file": "mengmei-duoduo.mintpth",
-  "size": 115010837,
-  "sha256": "fb345b5365958febbc625b03ce99e5c7bfc585d2faa18838bd0f0df60746834f",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-duoduo.mintpth"
+  "size": 144473365,
+  "sha256": "d24b175d9c58a93905885f24c8852825207339e034245921e5acaebc262cecb3",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei-v2/mengmei-duoduo.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "mengmei-duoduo.mintpth",
+   "size": 115010837,
+   "sha256": "fb345b5365958febbc625b03ce99e5c7bfc585d2faa18838bd0f0df60746834f",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-duoduo.mintpth"
+  }
  },
  {
   "id": "mengmei-mengjie",
@@ -2445,9 +3201,16 @@
   "series": "萌妹系列",
   "tier": "pro",
   "file": "mengmei-mengjie.mintpth",
-  "size": 115010838,
-  "sha256": "bb3e21f1ec7e5ca9535d9e5e4098e842f5c43cbb88d5d584411138f00855b2b4",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-mengjie.mintpth"
+  "size": 144473366,
+  "sha256": "fadb3964858cafd63dd4f39f7cb0f485601630b106d0add3709d5b997a286264",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei-v2/mengmei-mengjie.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "mengmei-mengjie.mintpth",
+   "size": 115010838,
+   "sha256": "bb3e21f1ec7e5ca9535d9e5e4098e842f5c43cbb88d5d584411138f00855b2b4",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-mengjie.mintpth"
+  }
  },
  {
   "id": "mengmei-qianmei",
@@ -2455,9 +3218,16 @@
   "series": "萌妹系列",
   "tier": "pro",
   "file": "mengmei-qianmei.mintpth",
-  "size": 110292246,
-  "sha256": "531d9c1c12c889b488fb6f08d2f2beace7a77e55e09934c4a259625a99182d65",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-qianmei.mintpth"
+  "size": 139754774,
+  "sha256": "f4962ddf04bda1aa48b3b205086a1d2342cad63357776f9a3f8ffa5fcfb82994",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei-v2/mengmei-qianmei.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "mengmei-qianmei.mintpth",
+   "size": 110292246,
+   "sha256": "531d9c1c12c889b488fb6f08d2f2beace7a77e55e09934c4a259625a99182d65",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-qianmei.mintpth"
+  }
  },
  {
   "id": "mengmei-rourou",
@@ -2465,9 +3235,16 @@
   "series": "萌妹系列",
   "tier": "pro",
   "file": "mengmei-rourou.mintpth",
-  "size": 110292245,
-  "sha256": "66805bc186c9ce064b864fb062a6fbf785ad44485345ef489635c34bae148e36",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-rourou.mintpth"
+  "size": 139754773,
+  "sha256": "ba7b15a928494e5e0ea88db97c603d4a222ba7934755b4bebd982f6cacf9982e",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei-v2/mengmei-rourou.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "mengmei-rourou.mintpth",
+   "size": 110292245,
+   "sha256": "66805bc186c9ce064b864fb062a6fbf785ad44485345ef489635c34bae148e36",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-rourou.mintpth"
+  }
  },
  {
   "id": "mengmei-tianxin",
@@ -2475,9 +3252,16 @@
   "series": "萌妹系列",
   "tier": "pro",
   "file": "mengmei-tianxin.mintpth",
-  "size": 115010838,
-  "sha256": "a8980febb0e15f04614ea8cab9f9ccdbb70de796b22a747a6c5973dfe93466bc",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-tianxin.mintpth"
+  "size": 144473366,
+  "sha256": "c14bba80576198daf505a3aca226fb5f5472f35030d4868e460aa187c727e157",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei-v2/mengmei-tianxin.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "mengmei-tianxin.mintpth",
+   "size": 115010838,
+   "sha256": "a8980febb0e15f04614ea8cab9f9ccdbb70de796b22a747a6c5973dfe93466bc",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-tianxin.mintpth"
+  }
  },
  {
   "id": "mengmei-wanzi",
@@ -2485,9 +3269,16 @@
   "series": "萌妹系列",
   "tier": "pro",
   "file": "mengmei-wanzi.mintpth",
-  "size": 110292244,
-  "sha256": "81efed47d83f7c5cfb4b18fb7fbde9844ce06217f6512de1b537b4b079be4a49",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-wanzi.mintpth"
+  "size": 139754772,
+  "sha256": "50ea9f1cda7151776ec766bde8aee0f845b24ea461a3c33df0cb3200be3f1c8a",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei-v2/mengmei-wanzi.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "mengmei-wanzi.mintpth",
+   "size": 110292244,
+   "sha256": "81efed47d83f7c5cfb4b18fb7fbde9844ce06217f6512de1b537b4b079be4a49",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-wanzi.mintpth"
+  }
  },
  {
   "id": "mengmei-xiaoxiao",
@@ -2495,9 +3286,16 @@
   "series": "萌妹系列",
   "tier": "pro",
   "file": "mengmei-xiaoxiao.mintpth",
-  "size": 115010839,
-  "sha256": "26ca9aeaababfd9e92035e23dc0a5ee3bea5c04036f107ecaca75029a9e8ed79",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-xiaoxiao.mintpth"
+  "size": 144473367,
+  "sha256": "f18c25b7e40b0df3c54b4880a16342c4399820f5be31da74aaf8e0f08d3d4c26",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei-v2/mengmei-xiaoxiao.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "mengmei-xiaoxiao.mintpth",
+   "size": 115010839,
+   "sha256": "26ca9aeaababfd9e92035e23dc0a5ee3bea5c04036f107ecaca75029a9e8ed79",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-xiaoxiao.mintpth"
+  }
  },
  {
   "id": "mengmei-xiaolan",
@@ -2505,9 +3303,16 @@
   "series": "萌妹系列",
   "tier": "pro",
   "file": "mengmei-xiaolan.mintpth",
-  "size": 110292246,
-  "sha256": "3a5191a3562fadaae6f3504a5681c804b788c40f61e7c2bf10cc467a64075ba8",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-xiaolan.mintpth"
+  "size": 139754774,
+  "sha256": "fecc9f15008ed722a48c7332b491d7c8eca0ae4cff3ac6ffd8784f07bc1404af",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei-v2/mengmei-xiaolan.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "mengmei-xiaolan.mintpth",
+   "size": 110292246,
+   "sha256": "3a5191a3562fadaae6f3504a5681c804b788c40f61e7c2bf10cc467a64075ba8",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-xiaolan.mintpth"
+  }
  },
  {
   "id": "mengmei-xiaoning",
@@ -2515,9 +3320,16 @@
   "series": "萌妹系列",
   "tier": "pro",
   "file": "mengmei-xiaoning.mintpth",
-  "size": 110292247,
-  "sha256": "914d56f7bae2830c05c211fa0792302954fa400cdbf85ea7328b7dc5c073f588",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-xiaoning.mintpth"
+  "size": 139754775,
+  "sha256": "f6b7c196f617db76a57763d5772a6bcf290d0ae0ac8962cd635ecf596b1a79a3",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei-v2/mengmei-xiaoning.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "mengmei-xiaoning.mintpth",
+   "size": 110292247,
+   "sha256": "914d56f7bae2830c05c211fa0792302954fa400cdbf85ea7328b7dc5c073f588",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-xiaoning.mintpth"
+  }
  },
  {
   "id": "mengmei-xiaomeng",
@@ -2525,9 +3337,16 @@
   "series": "萌妹系列",
   "tier": "pro",
   "file": "mengmei-xiaomeng.mintpth",
-  "size": 110292247,
-  "sha256": "76b2ab3f15b7a85d6bb5147243098dabbe8f61e507ce6435f354b7ea68e96876",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-xiaomeng.mintpth"
+  "size": 139754775,
+  "sha256": "f509a7cf67dfd292dac97de14b02085b35d4e0eeca7ae8a1f2ba9adb3e269378",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei-v2/mengmei-xiaomeng.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "mengmei-xiaomeng.mintpth",
+   "size": 110292247,
+   "sha256": "76b2ab3f15b7a85d6bb5147243098dabbe8f61e507ce6435f354b7ea68e96876",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-mengmei/mengmei-xiaomeng.mintpth"
+  }
  },
  {
   "id": "daixiaoju-lulu",
@@ -2535,9 +3354,16 @@
   "series": "呆小橘系列",
   "tier": "pro",
   "file": "daixiaoju-lulu.mintpth",
-  "size": 57582296,
-  "sha256": "c924d310192ffd6eb6b87357ddf0aff006a99517467c3e9873ab6a223cdf6dc6",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-daixiaoju/daixiaoju-lulu.mintpth"
+  "size": 72364759,
+  "sha256": "176bd25b213a40ac17de94cd37b719bd6d535db87f82bd5058fc23c30ccd97c3",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-daixiaoju-v2/daixiaoju-lulu.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "daixiaoju-lulu.mintpth",
+   "size": 57582296,
+   "sha256": "c924d310192ffd6eb6b87357ddf0aff006a99517467c3e9873ab6a223cdf6dc6",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-daixiaoju/daixiaoju-lulu.mintpth"
+  }
  },
  {
   "id": "daixiaoju-koukou",
@@ -2545,9 +3371,16 @@
   "series": "呆小橘系列",
   "tier": "pro",
   "file": "daixiaoju-koukou.mintpth",
-  "size": 57553064,
-  "sha256": "c45a42c1bfded62281133c8a67ed8dbaedf2cd4305ff02a4c62c7c6d0644e73a",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-daixiaoju/daixiaoju-koukou.mintpth"
+  "size": 72335527,
+  "sha256": "9734b7c6394d834a5ff78bde46c9b39e234bff732a2b787121f8b4b0cacb61be",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-daixiaoju-v2/daixiaoju-koukou.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "daixiaoju-koukou.mintpth",
+   "size": 57553064,
+   "sha256": "c45a42c1bfded62281133c8a67ed8dbaedf2cd4305ff02a4c62c7c6d0644e73a",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-daixiaoju/daixiaoju-koukou.mintpth"
+  }
  },
  {
   "id": "daixiaoju-beibei",
@@ -2555,9 +3388,16 @@
   "series": "呆小橘系列",
   "tier": "pro",
   "file": "daixiaoju-beibei.mintpth",
-  "size": 57584254,
-  "sha256": "a056ab3980dd48d8c80af72311e27e1956ed98084b204a1595aa49df7a1ca9d3",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-daixiaoju/daixiaoju-beibei.mintpth"
+  "size": 72366717,
+  "sha256": "57a96fdaeb4f00156ea1201566125edff1503d34da83efffefc57f5aa4f4d019",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-daixiaoju-v2/daixiaoju-beibei.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "daixiaoju-beibei.mintpth",
+   "size": 57584254,
+   "sha256": "a056ab3980dd48d8c80af72311e27e1956ed98084b204a1595aa49df7a1ca9d3",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-daixiaoju/daixiaoju-beibei.mintpth"
+  }
  },
  {
   "id": "daixiaoju-tangtang",
@@ -2565,8 +3405,15 @@
   "series": "呆小橘系列",
   "tier": "pro",
   "file": "daixiaoju-tangtang.mintpth",
-  "size": 55193540,
-  "sha256": "cfaae08a09855c6dccb0bb22b6db2ed1123de79597185f687ff16743b40cc7a8",
-  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-daixiaoju/daixiaoju-tangtang.mintpth"
+  "size": 69976003,
+  "sha256": "94d445081c2d987bd475e8d6889cd1b1d0e9d48eaed1a31771776a8525917815",
+  "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-daixiaoju-v2/daixiaoju-tangtang.mintpth",
+  "min_version": "10.1.0",
+  "old": {
+   "file": "daixiaoju-tangtang.mintpth",
+   "size": 55193540,
+   "sha256": "cfaae08a09855c6dccb0bb22b6db2ed1123de79597185f687ff16743b40cc7a8",
+   "url": "https://github.com/Link2theWorld/Mintaria-Voices/releases/download/pro-daixiaoju/daixiaoju-tangtang.mintpth"
+  }
  }
 ]
